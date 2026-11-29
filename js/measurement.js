@@ -292,7 +292,8 @@
                     if (routedCampaign) safe.searchParams.set('campaign', routedCampaign);
                 }
                 gtag('config', ID, {send_page_view: false, allow_ad_personalization_signals: false,
-                    allow_google_signals: false, cookie_domain: 'puritysb.github.io', cookie_path: '/ViewLingo/',
+                    allow_google_signals: false, cookie_domain: window.location.hostname === 'viewlingo.foundby.kr' ? 'none' : 'puritysb.github.io',
+                    cookie_path: window.location.hostname === 'viewlingo.foundby.kr' ? '/' : '/ViewLingo/',
                     page_location: safe.href, page_referrer: '', page_title: document.title});
             }
         }

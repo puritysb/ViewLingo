@@ -91,3 +91,5 @@
 .v3-showreel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid #53776b; border-radius: 12px; background: #102c2a; }
 .v3-showreel video:focus-visible { outline: 3px solid #81e8bd; outline-offset: 4px; }
 .v3-showreel figcaption { color: #c2d9cf; font-size: .84rem; line-height: 1.8; margin-top: 12px; max-width: 1000px; }
+
+.acquisition-proof .v3-showreel figcaption { color: var(--text-on-light, #284d43); }
