@@ -12,7 +12,8 @@ test('each homepage uses its own hero, showreel, use-case video and settings lan
         const html = fs.readFileSync(file, 'utf8');
         assert.match(html, new RegExp(`data-video="[^\"]*20261027/${locale}/demo.mp4"`), file);
         const sources = [...html.matchAll(/<source src="([^\"]+)"/g)].map(match => match[1].split('?')[0]);
-        assert.equal(sources.length, 2, file);
+        assert.equal(sources.length, 3, file);
+        assert.equal(sources[0], `/assets/showcase/${locale}/screen-translation.mp4`, file);
         for (const name of ['showreel.mp4', 'use-cases.mp4']) {
             assert(sources.some(src => src.endsWith(`${mediaRoot}/${locale}/${name}`)), `${file}: ${name}`);
         }
@@ -23,7 +24,7 @@ test('each homepage uses its own hero, showreel, use-case video and settings lan
         for (const match of html.matchAll(/(?:src|poster)="([^\"]+)"/g)) {
             const url = match[1].split('?')[0];
             if (!url.startsWith('http') && !url.startsWith('data:')) {
-                assert(fs.existsSync(path.resolve(path.dirname(file), url)), `${file}: missing ${url}`);
+                assert(fs.existsSync(url.startsWith('/') ? path.resolve(url.slice(1)) : path.resolve(path.dirname(file), url)), `${file}: missing ${url}`);
             }
         }
     }
