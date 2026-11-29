@@ -1,0 +1,4 @@
+main img { display: block; max-width: 100%; height: auto; }
+main figure { margin: 1.25rem 0; }
+main figcaption { margin-block: .5rem; }
+main .v3-app-icon { width: 5rem; }
