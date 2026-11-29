@@ -21,7 +21,7 @@ Kéo khung ngắm lên game, video, ảnh, PDF hay bất kỳ cửa sổ ứng d
 
 ### 💡 Giá Đơn Giản và Minh Bạch
 - Mua một lần, không cần đăng ký. Xem giá tại khu vực của bạn trên App Store.
-- Dịch bằng Apple không cần tài khoản. So sánh DeepL tùy chọn trong 3.0 cần tài khoản API riêng của bạn; phí và giới hạn của nhà cung cấp được áp dụng riêng.
+- Bạn không cần tài khoản để dùng dịch vụ dịch của Apple. Để kết nối DeepL hoặc OpenAI ở khu vực được hỗ trợ, bạn cần khóa API của riêng mình. Nhà cung cấp áp dụng mức phí và giới hạn riêng.
 - Dùng công cụ dịch của Apple có sẵn trên máy Mac
 - Bản dịch Apple mặc định hoạt động ngoại tuyến sau khi tải gói ngôn ngữ.
 
@@ -48,7 +48,7 @@ Kéo khung ngắm lên game, video, ảnh, PDF hay bất kỳ cửa sổ ứng d
 - 📧 Email: admin@foundby.kr
 
 ### 🔐 Quyền Riêng Tư
-Chụp thông thường và Live dùng Apple trên Mac; phiên bản 2.x tiếp tục xử lý cục bộ. Trong 3.0, bạn có thể lưu khóa API DeepL riêng vào Chuỗi khóa, đồng ý rồi chủ động yêu cầu so sánh riêng. Chỉ gửi nguyên văn đã chọn, tối đa năm đoạn trước đó trong cùng ảnh chụp và năm thuật ngữ đã chọn. Không gửi hình ảnh, tiêu đề cửa sổ hay toàn bộ lịch sử. Lịch sử và dự án được lưu cục bộ; ứng dụng không thu thập dữ liệu đo từ xa. Hãy xem điều khoản dữ liệu của nhà cung cấp và không gửi nội dung cá nhân hoặc bí mật bằng Free / Developer. Xem [Chính sách quyền riêng tư](https://viewlingo.foundby.kr/privacy.html).
+Chế độ chụp và Live mặc định dùng dịch vụ dịch của Apple trên máy Mac. Sau khi đồng ý gửi văn bản, bạn có thể chọn dịch vụ đã kết nối để dịch nội dung chụp. Nếu dịch vụ đó không khả dụng, ViewLingo sẽ dùng dịch vụ dịch của Apple. Khi so sánh bản dịch, hãy kiểm tra nội dung trước khi gửi. Chỉ gửi nguyên văn đã chọn, tối đa năm đoạn trước đó trong cùng ảnh chụp và năm thuật ngữ đã chọn. Không gửi hình ảnh, tiêu đề cửa sổ hay toàn bộ lịch sử. Lịch sử và dự án được lưu cục bộ; ứng dụng không thu thập dữ liệu đo từ xa. Hãy xem điều khoản dữ liệu của nhà cung cấp và không gửi nội dung cá nhân hoặc bí mật bằng Free / Developer. Xem [Chính sách quyền riêng tư](https://viewlingo.foundby.kr/privacy.html).
 
 ### 🌟 Tại Sao Chọn ViewLingo?
 - **Tức thì**: Không cần sao chép-dán, không cần chuyển ứng dụng

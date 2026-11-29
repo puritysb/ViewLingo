@@ -1,0 +1,10 @@
+.store-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: 10px;
+    text-decoration: none;
+}
+
+.store-badge img { display: block; height: 40px; width: auto; }
+.store-badge:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

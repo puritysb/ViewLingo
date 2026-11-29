@@ -4,6 +4,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const locales = { 'en-US': 'index.html', ko: 'ko/index.html', ja: 'ja/index.html', 'zh-Hans': 'zh-hans/index.html', 'zh-Hant': 'zh-hant/index.html' };
+const badges = {
+    'en-US': 'en-us', 'en-GB': 'en-gb', ko: 'ko-kr', ja: 'ja-jp',
+    'zh-Hans': 'zh-cn', 'zh-Hant': 'zh-hk', 'de-DE': 'de-de', 'fr-FR': 'fr-fr',
+    'es-ES': 'es-es', 'es-MX': 'es-mx', 'pt-BR': 'pt-br', ru: 'ru-ru', th: 'th-th', vi: 'vi-vn'
+};
 const mediaRoot = 'assets/acquisition/20261029-localized';
 const manifest = JSON.parse(fs.readFileSync(`${mediaRoot}/manifest.json`, 'utf8'));
 
@@ -17,6 +22,7 @@ test('all homepage locales lead with the evergreen work and subtitle demo', () =
         assert.equal(sources[0], `/assets/showcase/${locale}/screen-translation.mp4`, file);
         assert.equal(sources.length, locales[locale] ? 2 : 1, file);
         assert(html.includes('id="real-demo"'), file);
+        assert(!html.includes('href="#real-demo"'), file);
         assert(!sources.some(src => src.includes('/showreel.mp4')), file);
         if (locales[locale]) {
             assert(html.indexOf('id="real-demo"') < html.indexOf('class="acquisition-details"'), file);
@@ -31,6 +37,25 @@ test('all homepage locales lead with the evergreen work and subtitle demo', () =
             }
         }
     }
+});
+
+test('all homepages use the shared design and an accessible Mac App Store badge', () => {
+    for (const [locale, badge] of Object.entries(badges)) {
+        const file = locales[locale] || `${locale.toLowerCase()}/index.html`;
+        const html = fs.readFileSync(file, 'utf8');
+        for (const css of ['home.css', 'common.css', 'acquisition.css', 'store-badge.css']) {
+            assert(html.includes(`css/${css}`), `${file}: ${css}`);
+        }
+        assert(html.includes('class="container acquisition-layout"'), file);
+        assert(html.includes('class="language-select"'), file);
+        const links = [...html.matchAll(/<a class="store-badge" href="(https:\/\/apps\.apple\.com\/[^"]*id6749508592[^"]*)">([^]*?)<\/a>/g)];
+        assert.equal(links.length, 1, file);
+        assert(links[0][2].includes(`src="/assets/apple-store-badges/${badge}.svg"`), file);
+        assert.match(links[0][2], /height="40" alt="[^"]+"/, file);
+        assert.match(html, locales[locale] ? /<p class="section-intro">[^<]*DeepL[^<]*OpenAI/ : /<p class="compatibility">[^<]*DeepL[^<]*OpenAI/, file);
+    }
+    const traditionalChinese = fs.readFileSync('assets/apple-store-badges/zh-hk.svg', 'utf8');
+    assert(traditionalChinese.includes('Badge_CNTC'));
 });
 
 test('the version history links to clearly labelled 3.0 archival videos and screenshots', () => {
@@ -67,7 +92,7 @@ test('all localized homepages load the shared media viewer and updated interacti
     for (const file of Object.values(locales)) {
         const html = fs.readFileSync(file, 'utf8');
         for (const asset of ['js/media.js', 'js/common.js', 'css/common.css', 'css/acquisition.css', 'assets/demo-interactive.js', 'assets/demo-interactive.css']) {
-            const revision = asset === 'css/acquisition.css' ? '2026112902' : asset === 'js/common.js' ? '2026110802' : '2026102902';
+            const revision = ['css/acquisition.css', 'css/common.css'].includes(asset) ? '2026112903' : asset === 'js/common.js' ? '2026110802' : '2026102902';
             assert(html.includes(`${asset}?v=${revision}`), `${file}: ${asset}`);
         }
     }

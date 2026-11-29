@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ViewLingo Demo Pages</title>
+    <link rel="stylesheet" href="../css/common.css?v=2026112903">
     <style>
         * {
             margin: 0;
@@ -13,8 +14,8 @@
         }
         
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: var(--vl-font);
+            background: var(--vl-surface);
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -32,14 +33,14 @@
         }
         
         h1 {
-            color: #333;
+            color: var(--vl-ink);
             font-size: 2.5rem;
             margin-bottom: 1rem;
             text-align: center;
         }
         
         .subtitle {
-            color: #666;
+            color: var(--vl-muted);
             text-align: center;
             margin-bottom: 3rem;
             font-size: 1.2rem;
@@ -52,11 +53,11 @@
         }
         
         .demo-card {
-            background: #f8f9fa;
+            background: var(--vl-surface);
             border-radius: 15px;
             padding: 2rem;
             text-decoration: none;
-            color: #333;
+            color: var(--vl-ink);
             transition: all 0.3s;
             border: 2px solid transparent;
         }
@@ -64,18 +65,18 @@
         .demo-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            border-color: #667eea;
+            border-color: var(--vl-link);
         }
         
         .demo-card h2 {
-            color: #667eea;
+            color: var(--vl-link);
             margin-bottom: 0.5rem;
             font-size: 1.5rem;
         }
         
         .demo-card .language {
             display: inline-block;
-            background: #667eea;
+            background: var(--vl-link);
             color: white;
             padding: 4px 12px;
             border-radius: 20px;
@@ -84,7 +85,7 @@
         }
         
         .demo-card p {
-            color: #666;
+            color: var(--vl-muted);
             line-height: 1.6;
         }
         
@@ -96,7 +97,7 @@
         }
         
         .footer a {
-            color: #667eea;
+            color: var(--vl-link);
             text-decoration: none;
             font-weight: 500;
         }

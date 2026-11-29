@@ -21,7 +21,7 @@ Ziehen Sie einen Sucher über ein Spiel, ein Video, ein Foto, ein PDF oder ein b
 
 ### 💡 Einfache und ehrliche Preise
 - Einmalkauf, kein Abonnement. Den Preis für deine Region findest du im App Store.
-- Für Apple-Übersetzungen ist kein Konto nötig. Der optionale DeepL-Vergleich in 3.0 erfordert Ihr eigenes API-Konto; Gebühren und Limits des Anbieters gelten separat.
+- Apple Übersetzung erfordert kein Konto. Für DeepL und in unterstützten Regionen für OpenAI benötigen Sie einen eigenen API-Schlüssel. Es gelten die Gebühren und Limits des Anbieters.
 - Nutzt die in Ihren Mac integrierte Übersetzungs-Engine von Apple
 - Die standardmäßige Apple-Übersetzung funktioniert nach dem Laden der Sprachpakete offline.
 
@@ -48,7 +48,7 @@ Ziehen Sie einen Sucher über ein Spiel, ein Video, ein Foto, ein PDF oder ein b
 - 📧 E-Mail: admin@foundby.kr
 
 ### 🔐 Datenschutz
-Normale Aufnahmen und Live verwenden Apple auf Ihrem Mac; 2.x bleibt lokal. In 3.0 können Sie Ihren eigenen DeepL-API-Schlüssel im Schlüsselbund speichern und nach Ihrer Zustimmung einen separaten Vergleich anfordern. Gesendet werden nur der ausgewählte Originaltext, höchstens fünf vorherige Passagen derselben Aufnahme und fünf ausgewählte Begriffe. Bilder, Fenstertitel und der gesamte Verlauf werden nicht gesendet. Verlauf und Projekte bleiben lokal; die App sammelt keine Telemetrie. Prüfen Sie die Datenbedingungen des Anbieters und senden Sie mit Free / Developer keine personenbezogenen oder vertraulichen Texte. Einzelheiten enthält die [Datenschutzerklärung](https://viewlingo.foundby.kr/privacy.html).
+Bei Bildschirmaufnahmen und in Live verwendet ViewLingo standardmäßig Apple Übersetzung auf Ihrem Mac. Wenn Sie der Textübermittlung zustimmen, können Sie für Aufnahmen einen verbundenen Dienst wählen. Ist er nicht verfügbar, verwendet ViewLingo Apple Übersetzung. Bei einem separaten Übersetzungsvergleich können Sie vorab prüfen, was gesendet wird. Gesendet werden nur der ausgewählte Originaltext, höchstens fünf vorherige Passagen derselben Aufnahme und fünf ausgewählte Begriffe. Bilder, Fenstertitel und der gesamte Verlauf werden nicht gesendet. Verlauf und Projekte bleiben lokal; die App sammelt keine Telemetrie. Prüfen Sie die Datenbedingungen des Anbieters und senden Sie mit Free / Developer keine personenbezogenen oder vertraulichen Texte. Einzelheiten enthält die [Datenschutzerklärung](https://viewlingo.foundby.kr/privacy.html).
 
 ### 🌟 Warum ViewLingo?
 - **Sofort**: Kein Kopieren und Einfügen, kein App-Wechsel
