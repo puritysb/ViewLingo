@@ -2,7 +2,7 @@
 
 🌍 Language: [English](../README.md) | [한국어](README-ko.md) | [日本語](README-ja.md) | **简体中文** | [繁體中文](README-zh-Hant.md) | [ไทย](README-th.md) | [Español](README-es.md) | [Français](README-fr.md) | [Deutsch](README-de.md) | [Tiếng Việt](README-vi.md)
 
-[版本历史](https://puritysb.github.io/ViewLingo/CHANGELOG.html)
+[版本历史](https://viewlingo.foundby.kr/CHANGELOG)
 
 [![在 Mac App Store 下载](https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg)](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12)
 
@@ -48,7 +48,7 @@
 - 📧 邮箱：admin@foundby.kr
 
 ### 🔐 隐私
-常规捕捉和Live使用Mac上的Apple翻译，2.x继续在本地运行。在3.0中，您可将自己的DeepL API密钥存入钥匙串，同意后主动请求单独比较。仅发送选定原文、同次捕捉中最多5段先前文本和5个术语，不发送截图、窗口标题或完整记录。记录和项目保存在本地，不收集应用遥测。请检查提供商的数据条款，不要通过Free / Developer发送个人信息或机密文本。详见[隐私政策](https://puritysb.github.io/ViewLingo/zh-hans/privacy.html)。
+常规捕捉和Live使用Mac上的Apple翻译，2.x继续在本地运行。在3.0中，您可将自己的DeepL API密钥存入钥匙串，同意后主动请求单独比较。仅发送选定原文、同次捕捉中最多5段先前文本和5个术语，不发送截图、窗口标题或完整记录。记录和项目保存在本地，不收集应用遥测。请检查提供商的数据条款，不要通过Free / Developer发送个人信息或机密文本。详见[隐私政策](https://viewlingo.foundby.kr/zh-hans/privacy.html)。
 
 ### 🌟 为什么选择 ViewLingo？
 - **即时**：无需复制粘贴，无需切换应用
@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
-  <a href="https://puritysb.github.io/ViewLingo/zh-hans/privacy.html">隐私政策</a> •
+  <a href="https://viewlingo.foundby.kr/zh-hans/privacy.html">隐私政策</a> •
   <a href="../SUPPORT.md">支持</a> •
-  <a href="https://puritysb.github.io/ViewLingo/CHANGELOG.html">发布说明</a>
+  <a href="https://viewlingo.foundby.kr/CHANGELOG">发布说明</a>
 </p>

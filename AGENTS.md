@@ -13,8 +13,9 @@ Live, the user's choice of a connected capture service, and optional comparisons
 separately. Describe when consent is needed and what leaves the Mac.
 
 Keep installation, support and the permanent version history easy to find.
-Link downloads to the Mac App Store and release notes to the Pages version
-history. Record individual releases in `CHANGELOG.md`. Keep the README useful
+Link downloads to the Mac App Store and release notes to the [official version
+history](https://viewlingo.foundby.kr/CHANGELOG). The default GitHub Pages URLs
+serve as compatibility links. See `website/README.md` for official deployment. Record individual releases in `CHANGELOG.md`. Keep the README useful
 across versions without copying the latest release announcement into it.
 
 Run `node --test tests/readme-links.test.cjs` after editing a README. The test

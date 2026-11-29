@@ -2,13 +2,13 @@
 
 Drag a viewfinder over dialogue in a game, subtitles in a video, or text in a PDF. ViewLingo reads the selected area and draws the translation over the original. Turn on Live to follow the next line as it appears.
 
-[Get ViewLingo on the Mac App Store](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12) · [Version history](https://puritysb.github.io/ViewLingo/CHANGELOG.html) · [Get support](SUPPORT.md)
+[Get ViewLingo on the Mac App Store](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12) · [Version history](https://viewlingo.foundby.kr/CHANGELOG) · [Get support](SUPPORT.md)
 
 🌍 Language: **English** | [한국어](docs/README-ko.md) | [日本語](docs/README-ja.md) | [简体中文](docs/README-zh-Hans.md) | [繁體中文](docs/README-zh-Hant.md) | [ไทย](docs/README-th.md) | [Español](docs/README-es.md) | [Français](docs/README-fr.md) | [Deutsch](docs/README-de.md) | [Tiếng Việt](docs/README-vi.md)
 
-[![Translated dialogue over the original game window](assets/acquisition/20261027/en-US/scene-1.jpg)](https://puritysb.github.io/ViewLingo/translate-japanese-games-on-mac.html)
+[![Translated dialogue over the original game window](assets/acquisition/20261027/en-US/scene-1.jpg)](https://viewlingo.foundby.kr/translate-japanese-games-on-mac.html)
 
-[Watch the Japanese game translation demo](https://puritysb.github.io/ViewLingo/translate-japanese-games-on-mac.html)
+[Watch the Japanese game translation demo](https://viewlingo.foundby.kr/translate-japanese-games-on-mac.html)
 
 ## Translate your first selection
 
@@ -24,14 +24,14 @@ ViewLingo also recognizes vertical Japanese, Chinese and Korean text. The availa
 - **Regular captures** can use a connected service after you select it and allow text sharing. The service receives recognized text and the source and target languages. If it is unavailable, ViewLingo falls back to Apple Translation.
 - **Translation comparison** lets you send a selected passage and any context or terms you choose, with separate consent. Supported Macs can also use Apple Private Cloud Compute for comparison. Connected providers may charge for API use.
 
-Screenshots and saved history stay on your Mac. You can clear history or change how long it is kept. The [privacy policy](https://puritysb.github.io/ViewLingo/privacy.html) explains each connection and how to withdraw consent.
+Screenshots and saved history stay on your Mac. You can clear history or change how long it is kept. The [privacy policy](https://viewlingo.foundby.kr/privacy.html) explains each connection and how to withdraw consent.
 
 ## Help and feedback
 
-- [User guide](https://puritysb.github.io/ViewLingo/guide.html) and [FAQ](https://puritysb.github.io/ViewLingo/faq.html) for setup and troubleshooting.
+- [User guide](https://viewlingo.foundby.kr/guide.html) and [FAQ](https://viewlingo.foundby.kr/faq.html) for setup and troubleshooting.
 - [Report a bug](https://github.com/puritysb/ViewLingo/issues/new?template=bug_report.md) or [ask a question in Discussions](https://github.com/puritysb/ViewLingo/discussions).
 
-This repository hosts the [ViewLingo website](https://puritysb.github.io/ViewLingo/) and public support materials. The Mac app is proprietary. [License](LICENSE)
+This repository maintains the [official ViewLingo website](https://viewlingo.foundby.kr/) and its public support materials. The Mac app is proprietary. [License](LICENSE)
 
 <details>
 <summary>Website maintenance</summary>

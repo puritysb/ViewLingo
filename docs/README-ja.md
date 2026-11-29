@@ -2,7 +2,7 @@
 
 🌍 Language: [English](../README.md) | [한국어](README-ko.md) | **日本語** | [简体中文](README-zh-Hans.md) | [繁體中文](README-zh-Hant.md) | [ไทย](README-th.md) | [Español](README-es.md) | [Français](README-fr.md) | [Deutsch](README-de.md) | [Tiếng Việt](README-vi.md)
 
-[バージョン履歴](https://puritysb.github.io/ViewLingo/CHANGELOG.html)
+[バージョン履歴](https://viewlingo.foundby.kr/CHANGELOG)
 
 [![Mac App Storeでダウンロード](https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg)](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12)
 
@@ -48,7 +48,7 @@
 - 📧 メール: admin@foundby.kr
 
 ### 🔐 プライバシー
-通常のキャプチャとLiveはMac上のApple翻訳を使用し、2.xは引き続きローカルで動作します。3.0では、ご自身のDeepL APIキーをキーチェーンに保存し、同意して別の比較を依頼できます。送信するのは選択した原文、同じキャプチャ内の直前の文章を最大5件、用語を最大5件だけです。画像、ウインドウ名、履歴全体は送りません。履歴とプロジェクトはローカル保存で、アプリの利用統計は収集しません。提供元のデータ条件を確認し、Free / Developerで個人情報や機密情報を送らないでください。詳しくは[プライバシーポリシー](https://puritysb.github.io/ViewLingo/ja/privacy.html)をご覧ください。
+通常のキャプチャとLiveはMac上のApple翻訳を使用し、2.xは引き続きローカルで動作します。3.0では、ご自身のDeepL APIキーをキーチェーンに保存し、同意して別の比較を依頼できます。送信するのは選択した原文、同じキャプチャ内の直前の文章を最大5件、用語を最大5件だけです。画像、ウインドウ名、履歴全体は送りません。履歴とプロジェクトはローカル保存で、アプリの利用統計は収集しません。提供元のデータ条件を確認し、Free / Developerで個人情報や機密情報を送らないでください。詳しくは[プライバシーポリシー](https://viewlingo.foundby.kr/ja/privacy.html)をご覧ください。
 
 ### 🌟 なぜViewLingoなのか？
 - **すぐに**: コピペ不要、アプリ切り替え不要
@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
-  <a href="https://puritysb.github.io/ViewLingo/ja/privacy.html">プライバシーポリシー</a> •
+  <a href="https://viewlingo.foundby.kr/ja/privacy.html">プライバシーポリシー</a> •
   <a href="../SUPPORT.md">サポート</a> •
-  <a href="https://puritysb.github.io/ViewLingo/CHANGELOG.html">リリースノート</a>
+  <a href="https://viewlingo.foundby.kr/CHANGELOG">リリースノート</a>
 </p>
