@@ -93,3 +93,5 @@
 .v3-showreel figcaption { color: #c2d9cf; font-size: .84rem; line-height: 1.8; margin-top: 12px; max-width: 1000px; }
 
 .acquisition-proof .v3-showreel figcaption { color: var(--text-on-light, #284d43); }
+
+.acquisition-hero .hero-media figcaption { color: #284d43; }

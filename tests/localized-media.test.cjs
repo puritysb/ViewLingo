@@ -7,25 +7,39 @@ const locales = { 'en-US': 'index.html', ko: 'ko/index.html', ja: 'ja/index.html
 const mediaRoot = 'assets/acquisition/20261029-localized';
 const manifest = JSON.parse(fs.readFileSync(`${mediaRoot}/manifest.json`, 'utf8'));
 
-test('each homepage uses its own hero, showreel, use-case video and settings language', () => {
-    for (const [locale, file] of Object.entries(locales)) {
+test('all homepage locales lead with the evergreen work and subtitle demo', () => {
+    const showcase = fs.readdirSync('assets/showcase');
+    assert.equal(showcase.length, 14);
+    for (const locale of showcase) {
+        const file = locales[locale] || `${locale.toLowerCase()}/index.html`;
         const html = fs.readFileSync(file, 'utf8');
-        assert.match(html, new RegExp(`data-video="[^\"]*20261027/${locale}/demo.mp4"`), file);
-        const sources = [...html.matchAll(/<source src="([^\"]+)"/g)].map(match => match[1].split('?')[0]);
-        assert.equal(sources.length, 3, file);
+        const sources = [...html.matchAll(/<source src="([^"]+)"/g)].map(match => match[1]);
         assert.equal(sources[0], `/assets/showcase/${locale}/screen-translation.mp4`, file);
-        for (const name of ['showreel.mp4', 'use-cases.mp4']) {
-            assert(sources.some(src => src.endsWith(`${mediaRoot}/${locale}/${name}`)), `${file}: ${name}`);
+        assert.equal(sources.length, locales[locale] ? 2 : 1, file);
+        assert(html.includes('id="real-demo"'), file);
+        assert(!sources.some(src => src.includes('/showreel.mp4')), file);
+        if (locales[locale]) {
+            assert.equal(sources[1], `/assets/acquisition/20261027/${locale}/gameplay.mp4`, file);
+            assert(html.includes(`href="/releases/viewlingo-3-0#${locale}"`), file);
         }
-        for (const name of ['poster.jpg', 'use-cases-poster.jpg', 'settings.jpg']) {
-            assert(html.includes(`${mediaRoot}/${locale}/${name}`), `${file}: ${name}`);
-        }
-        assert(!html.includes('20261028-v3/'), `${file}: obsolete Korean comparison is no longer the default localized demo`);
-        for (const match of html.matchAll(/(?:src|poster)="([^\"]+)"/g)) {
+        assert(!html.includes('20261028-v3/'), file);
+        for (const match of html.matchAll(/(?:src|poster)="([^"]+)"/g)) {
             const url = match[1].split('?')[0];
             if (!url.startsWith('http') && !url.startsWith('data:')) {
                 assert(fs.existsSync(url.startsWith('/') ? path.resolve(url.slice(1)) : path.resolve(path.dirname(file), url)), `${file}: missing ${url}`);
             }
+        }
+    }
+});
+
+test('the version history links to clearly labelled 3.0 archival videos and screenshots', () => {
+    const file = 'releases/viewlingo-3-0.html';
+    const html = fs.readFileSync(file, 'utf8');
+    assert(fs.readFileSync('CHANGELOG.md', 'utf8').includes('https://viewlingo.foundby.kr/releases/viewlingo-3-0'));
+    for (const locale of Object.keys(locales)) {
+        assert(html.includes(`id="${locale}"`), locale);
+        for (const name of ['showreel.mp4?v=2026102903','use-cases.mp4','poster.jpg','use-cases-poster.jpg','settings.jpg?v=2026102903']) {
+            assert(html.includes(`/${mediaRoot}/${locale}/${name}`), `${locale}: ${name}`);
         }
     }
 });
@@ -52,17 +66,8 @@ test('all localized homepages load the shared media viewer and updated interacti
     for (const file of Object.values(locales)) {
         const html = fs.readFileSync(file, 'utf8');
         for (const asset of ['js/media.js', 'js/common.js', 'css/common.css', 'css/acquisition.css', 'assets/demo-interactive.js', 'assets/demo-interactive.css']) {
-            const revision = asset === 'css/acquisition.css' ? '2026102903' : asset === 'js/common.js' ? '2026110802' : '2026102902';
+            const revision = asset === 'css/acquisition.css' ? '2026112901' : asset === 'js/common.js' ? '2026110802' : '2026102902';
             assert(html.includes(`${asset}?v=${revision}`), `${file}: ${asset}`);
-        }
-    }
-});
-
-test('changed baked-brand media bypasses the previous published browser cache', () => {
-    for (const [locale, file] of Object.entries(locales)) {
-        const html = fs.readFileSync(file, 'utf8');
-        for (const name of ['showreel.mp4', 'settings.jpg']) {
-            assert(html.includes(`${mediaRoot}/${locale}/${name}?v=2026102903`), `${file}: ${name}`);
         }
     }
 });

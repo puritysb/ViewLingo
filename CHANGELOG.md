@@ -28,6 +28,8 @@ Choose a connected service for screen captures after you approve text sharing. I
 
 ## Version 3.0.0 (October 30, 2026 KST)
 
+[Watch the ViewLingo 3.0 launch videos](https://viewlingo.foundby.kr/releases/viewlingo-3-0)
+
 - Compare the original, Apple and optional DeepL translations side by side, choose your wording and copy the result. Start from the viewfinder or translation history
 - Manage saved glossaries in DeepL settings, and choose the scene context and preferred terms for each comparison. Your key stays in Keychain, with a local monthly character limit
 - Drag to add, reorder or remove languages. Refreshed settings and compact viewfinder controls make the next action easier to find; navigation and toolbars use native glass on macOS 26 and later
