@@ -137,6 +137,7 @@ footer {
 a {
     color: var(--vl-focus, #2b7a45);
     text-decoration: none;
+    overflow-wrap: anywhere;
 }
 
 a:hover {
