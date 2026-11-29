@@ -21,7 +21,7 @@ Faites glisser un viseur sur un jeu, une vidéo, une photo, un PDF ou n'importe 
 
 ### 💡 Prix Simple et Honnête
 - Achat unique, sans abonnement. Consultez le prix dans votre région sur l’App Store.
-- Aucun compte n’est nécessaire pour Apple. Le comparatif DeepL facultatif de la version 3.0 nécessite votre propre compte API ; les tarifs et limites du fournisseur s’appliquent séparément.
+- La traduction Apple ne nécessite pas de compte. Pour connecter DeepL ou OpenAI dans une région prise en charge, vous avez besoin de votre propre clé API. Les frais et limites du fournisseur s’appliquent séparément.
 - Utilise le moteur de traduction d'Apple intégré à votre Mac
 - La traduction Apple par défaut fonctionne hors ligne après le téléchargement des packs de langue.
 
@@ -48,7 +48,7 @@ Faites glisser un viseur sur un jeu, une vidéo, une photo, un PDF ou n'importe 
 - 📧 Email : admin@foundby.kr
 
 ### 🔐 Confidentialité
-Les captures habituelles et Live utilisent Apple sur votre Mac ; la version 2.x reste locale. Dans la version 3.0, vous pouvez enregistrer votre propre clé API DeepL dans le Trousseau et demander une comparaison séparée après consentement. Seuls le texte original choisi, au plus cinq passages précédents de la même capture et cinq termes sélectionnés sont envoyés. Les images, titres de fenêtres et l’historique complet ne sont pas envoyés. L’historique et les projets restent locaux ; l’app ne collecte aucune télémétrie. Vérifiez les conditions de données du fournisseur et n’envoyez pas de textes personnels ou confidentiels avec Free / Developer. Consultez la [Politique de Confidentialité](https://viewlingo.foundby.kr/privacy.html).
+Les captures et le mode Live utilisent par défaut la traduction Apple sur votre Mac. Si vous acceptez l’envoi du texte, vous pouvez choisir un service connecté pour traduire une capture. Si ce service est indisponible, ViewLingo utilise la traduction Apple. Lors d’une comparaison, vérifiez le contenu avant de l’envoyer. Seuls le texte original choisi, au plus cinq passages précédents de la même capture et cinq termes sélectionnés sont envoyés. Les images, titres de fenêtres et l’historique complet ne sont pas envoyés. L’historique et les projets restent locaux ; l’app ne collecte aucune télémétrie. Vérifiez les conditions de données du fournisseur et n’envoyez pas de textes personnels ou confidentiels avec Free / Developer. Consultez la [Politique de Confidentialité](https://viewlingo.foundby.kr/privacy.html).
 
 ### 🌟 Pourquoi ViewLingo ?
 - **Instantané** : Pas de copier-coller, pas de changement d'app

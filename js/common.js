@@ -149,7 +149,7 @@
         });
     }
 
-    var LOCALES = ['ko', 'ja', 'zh-hans', 'zh-hant'];
+    var LOCALES = ['ko', 'ja', 'zh-hans', 'zh-hant', 'en-gb', 'de-de', 'fr-fr', 'es-es', 'es-mx', 'pt-br', 'ru', 'th', 'vi'];
 
     /* 'en' at the site root, otherwise the locale directory we are inside.
        Works for /ViewLingo/ko/index.html and for the directory URL /ViewLingo/ko/. */
@@ -193,7 +193,7 @@
         toggle.type = 'button';
         var menuLabels = { en: 'Navigation menu', ko: '탐색 메뉴', ja: 'ナビゲーションメニュー',
             'zh-hans': '导航菜单', 'zh-hant': '導覽選單' };
-        toggle.setAttribute('aria-label', menuLabels[currentLocale()] || menuLabels.en);
+        toggle.setAttribute('aria-label', (nav.dataset && nav.dataset.menuLabel) || menuLabels[currentLocale()] || menuLabels.en);
         toggle.setAttribute('aria-expanded', 'false');
         toggle.setAttribute('aria-controls', navLinks.id || 'primary-navigation');
         toggle.innerHTML = '<span></span><span></span><span></span>';

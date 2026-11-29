@@ -9,7 +9,7 @@ Path(sys.argv[1]).write_text(f"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Version history | ViewLingo</title>
 <link rel="canonical" href="https://viewlingo.foundby.kr/CHANGELOG">
-<link rel="stylesheet" href="/css/feedback.css">
+<link rel="stylesheet" href="/css/feedback.css?v=2026112903">
 <script src="js/legacy-site.js"></script>
 </head><body><main><p><a href="/">ViewLingo</a></p>{history}</main></body></html>
 """)

@@ -21,7 +21,7 @@ ViewLingo also recognizes vertical Japanese, Chinese and Korean text. The availa
 ## Where translation happens
 
 - **Default captures and Live** use Apple Translation on your Mac and work offline after the language packs are downloaded. Text recognition happens on your Mac.
-- **Regular captures** can use a connected service after you select it and allow text sharing. The service receives recognized text and the source and target languages. If it is unavailable, ViewLingo falls back to Apple Translation.
+- **Regular captures** can use DeepL or, in supported regions, OpenAI after you select a connected service and allow text sharing. The service receives recognized text and the source and target languages. If it is unavailable, ViewLingo falls back to Apple Translation.
 - **Translation comparison** lets you send a selected passage and any context or terms you choose, with separate consent. Supported Macs can also use Apple Private Cloud Compute for comparison. Connected providers may charge for API use.
 
 Screenshots and saved history stay on your Mac. You can clear history or change how long it is kept. The [privacy policy](https://viewlingo.foundby.kr/privacy.html) explains each connection and how to withdraw consent.
@@ -38,7 +38,7 @@ This repository maintains the [official ViewLingo website](https://viewlingo.fou
 
 The displayed product name is **ViewLingo** in every language, including wordmarks, badges and editorial video/image text. Do not transform the brand to uppercase. Technical identifiers and historical capture pixels retain their original spelling.
 
-Website maintainers: homepages share `css/home.css` and `css/acquisition.css`; navigation and the native language selector use `css/common.css`. Keep the five localized homepage structures aligned. `assets/tokens.css` is generated from the app and must not be edited by hand. Update shared asset version queries when publishing CSS or script changes. The public URL inventory is `sitemap.xml`; publishing it does not confirm search-engine indexing.
+Website maintainers: homepages share `css/home.css` and `css/acquisition.css`; navigation and the native language selector use `css/common.css`. Keep the homepage header, lead demo, store badge and language selector aligned across all 14 locales. FAQ, guides, privacy, support and release history share the typography and colour values from `css/common.css`. Keep each page’s content layout suited to its purpose. `assets/tokens.css` is generated from the app and must not be edited by hand. Update shared asset version queries when publishing CSS or script changes. The public URL inventory is `sitemap.xml`; publishing it does not confirm search-engine indexing.
 
 Image thumbnails use a native dialog from `js/media.js`: Close, Escape and the backdrop return to the same page and restore focus. Media playback is exclusive, including the dynamically created hero video. FAQ answers use native disclosures; the interactive illustration has a keyboard-accessible example button and is explicitly not a performance benchmark.
 

@@ -1,10 +1,12 @@
+@import url("common.css?v=2026112903");
+
 :root {
     color-scheme: light dark;
-    font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-    color: #15372d;
-    background: #f4f7f2;
-    --link: #146248;
-    --line: #c4d7ce;
+    font-family: var(--vl-font, system-ui, sans-serif);
+    color: var(--vl-ink);
+    background: var(--vl-surface);
+    --link: var(--vl-link);
+    --line: var(--vl-line);
 }
 
 body { margin: 0; line-height: 1.6; }
@@ -23,4 +25,4 @@ nav ul { display: flex; flex-wrap: wrap; gap: .5rem 1rem; padding: 0; list-style
     :root { color: #ecf5ef; background: #122923; --link: #a8e9c9; --line: #426a5b; }
 }
 
-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: .75rem; background: #122923; }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--vl-radius-media); background: #122923; }

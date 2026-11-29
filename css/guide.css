@@ -9,10 +9,10 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: var(--vl-font, system-ui, sans-serif);
     line-height: 1.6;
-    color: #333;
-    background: #f8f9fa;
+    color: var(--vl-ink, #173e35);
+    background: var(--vl-surface, #f5f6f2);
 }
 
 .container {
@@ -22,7 +22,7 @@ body {
 }
 
 header {
-    background: linear-gradient(135deg, #2b7a45 0%, #1b5130 100%);
+    background: linear-gradient(135deg, var(--vl-focus, #2b7a45) 0%, #1b5130 100%);
     color: white;
     padding: 3rem 0;
     margin-bottom: 3rem;
@@ -49,22 +49,22 @@ h1 {
 }
 
 .guide-section h2 {
-    color: #2b7a45;
+    color: var(--vl-focus, #2b7a45);
     margin-bottom: 1.5rem;
     font-size: 1.8rem;
-    border-bottom: 2px solid #2b7a45;
+    border-bottom: 2px solid var(--vl-focus, #2b7a45);
     padding-bottom: 0.5rem;
 }
 
 .guide-section h3 {
-    color: #333;
+    color: var(--vl-ink, #173e35);
     margin: 2rem 0 1rem 0;
     font-size: 1.3rem;
 }
 
 .step-by-step {
-    background: #f8f9fa;
-    border-radius: 10px;
+    background: var(--vl-surface, #f5f6f2);
+    border-radius: var(--vl-radius-control, 10px);
     padding: 1.5rem;
     margin: 1.5rem 0;
 }
@@ -84,7 +84,7 @@ h1 {
 }
 
 .step-number {
-    background: #2b7a45;
+    background: var(--vl-focus, #2b7a45);
     color: white;
     width: 30px;
     height: 30px;
@@ -99,7 +99,7 @@ h1 {
 
 .step-content h4 {
     margin-bottom: 0.5rem;
-    color: #333;
+    color: var(--vl-ink, #173e35);
 }
 
 .step-content p {
@@ -108,7 +108,7 @@ h1 {
 }
 
 .keyboard-shortcut {
-    background: #333;
+    background: var(--vl-ink, #173e35);
     color: white;
     padding: 4px 8px;
     border-radius: 4px;
@@ -142,30 +142,30 @@ h1 {
 }
 
 .feature-card {
-    background: #f8f9fa;
+    background: var(--vl-surface, #f5f6f2);
     padding: 1.5rem;
-    border-radius: 10px;
-    border-left: 4px solid #2b7a45;
+    border-radius: var(--vl-radius-control, 10px);
+    border-left: 4px solid var(--vl-focus, #2b7a45);
 }
 
 .feature-card h4 {
-    color: #2b7a45;
+    color: var(--vl-focus, #2b7a45);
     margin-bottom: 0.5rem;
 }
 
 .screenshot-placeholder {
     background: #e9ecef;
     border: 2px dashed #dee2e6;
-    border-radius: 10px;
+    border-radius: var(--vl-radius-control, 10px);
     padding: 2rem;
     text-align: center;
     margin: 1rem 0;
-    color: #6c757d;
+    color: var(--vl-muted, #53685e);
 }
 
 .back-link {
     display: inline-block;
-    background: #2b7a45;
+    background: var(--vl-focus, #2b7a45);
     color: white;
     padding: 12px 24px;
     border-radius: 25px;
@@ -175,12 +175,12 @@ h1 {
 }
 
 .back-link:hover {
-    background: #5a6fd8;
+    background: var(--vl-ink, #173e35);
 }
 
 .navigation {
     background: white;
-    border-radius: 10px;
+    border-radius: var(--vl-radius-control, 10px);
     padding: 1.5rem;
     margin-bottom: 2rem;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
@@ -188,7 +188,7 @@ h1 {
 
 .navigation h3 {
     margin-bottom: 1rem;
-    color: #333;
+    color: var(--vl-ink, #173e35);
 }
 
 .navigation ul {
@@ -202,7 +202,7 @@ h1 {
 }
 
 .navigation a {
-    color: #2b7a45;
+    color: var(--vl-focus, #2b7a45);
     text-decoration: none;
     font-weight: 500;
 }

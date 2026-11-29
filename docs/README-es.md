@@ -21,7 +21,7 @@ Arrastra un visor sobre un juego, un video, una foto, un PDF o cualquier ventana
 
 ### 💡 Precio Simple y Honesto
 - Compra única, sin suscripción. Consulta el precio de tu región en el App Store.
-- Apple no requiere una cuenta para traducir. La comparación opcional con DeepL en 3.0 requiere tu propia cuenta de API; sus tarifas y límites se aplican por separado.
+- La traducción de Apple no requiere una cuenta. Para conectar DeepL u OpenAI, donde esté disponible, necesitas tu propia clave de API. Se aplican las tarifas y los límites del proveedor.
 - Usa el motor de traducción de Apple integrado en tu Mac
 - La traducción predeterminada de Apple funciona sin conexión tras descargar los paquetes de idioma.
 
@@ -48,7 +48,7 @@ Arrastra un visor sobre un juego, un video, una foto, un PDF o cualquier ventana
 - 📧 Email: admin@foundby.kr
 
 ### 🔐 Privacidad
-Las capturas normales y Live usan Apple en tu Mac; 2.x sigue funcionando localmente. En 3.0, puedes guardar tu clave de API de DeepL en el Llavero y solicitar una comparación separada después de dar tu consentimiento. Solo se envían el original seleccionado, hasta cinco pasajes anteriores de la misma captura y cinco términos elegidos. No se envían imágenes, títulos de ventanas ni el historial completo. El historial y los proyectos se guardan localmente; la app no recopila telemetría. Revisa las condiciones de datos del proveedor y no envíes textos personales o confidenciales con Free / Developer. Consulta la [Política de Privacidad](https://viewlingo.foundby.kr/privacy.html).
+Las capturas y Live usan por defecto la traducción de Apple en tu Mac. Si autorizas el envío de texto, puedes elegir un servicio conectado para traducir una captura. Si el servicio no está disponible, ViewLingo usa la traducción de Apple. Si solicitas una comparación, revisa el contenido antes de enviarlo. Solo se envían el original seleccionado, hasta cinco pasajes anteriores de la misma captura y cinco términos elegidos. No se envían imágenes, títulos de ventanas ni el historial completo. El historial y los proyectos se guardan localmente; la app no recopila telemetría. Revisa las condiciones de datos del proveedor y no envíes textos personales o confidenciales con Free / Developer. Consulta la [Política de Privacidad](https://viewlingo.foundby.kr/privacy.html).
 
 ### 🌟 ¿Por qué ViewLingo?
 - **Instantáneo**: Sin copiar y pegar, sin cambiar de app

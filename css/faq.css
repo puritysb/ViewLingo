@@ -9,10 +9,10 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: var(--vl-font, system-ui, sans-serif);
     line-height: 1.6;
-    color: #333;
-    background: #f8f9fa;
+    color: var(--vl-ink, #173e35);
+    background: var(--vl-surface, #f5f6f2);
 }
 
 .container {
@@ -22,7 +22,7 @@ body {
 }
 
 header {
-    background: linear-gradient(135deg, #2b7a45 0%, #1b5130 100%);
+    background: linear-gradient(135deg, var(--vl-focus, #2b7a45) 0%, #1b5130 100%);
     color: white;
     padding: 3rem 0;
     margin-bottom: 3rem;
@@ -49,23 +49,23 @@ h1 {
 }
 
 .faq-section h2 {
-    color: #2b7a45;
+    color: var(--vl-focus, #2b7a45);
     margin-bottom: 1.5rem;
     font-size: 1.8rem;
-    border-bottom: 2px solid #2b7a45;
+    border-bottom: 2px solid var(--vl-focus, #2b7a45);
     padding-bottom: 0.5rem;
 }
 
 .faq-item {
     margin-bottom: 2rem;
-    border-left: 4px solid #2b7a45;
+    border-left: 4px solid var(--vl-focus, #2b7a45);
     padding-left: 1.5rem;
 }
 
 .faq-question {
     font-size: 1.2rem;
     font-weight: 600;
-    color: #333;
+    color: var(--vl-ink, #173e35);
     margin-bottom: 0.8rem;
     cursor: pointer;
     display: flex;
@@ -79,7 +79,7 @@ h1 {
 .faq-question::marker { content: ''; }
 
 .faq-question:hover {
-    color: #2b7a45;
+    color: var(--vl-focus, #2b7a45);
 }
 
 .faq-answer {
@@ -114,7 +114,7 @@ h1 {
 
 .back-link {
     display: inline-block;
-    background: #2b7a45;
+    background: var(--vl-focus, #2b7a45);
     color: white;
     padding: 12px 24px;
     border-radius: 25px;
@@ -124,15 +124,15 @@ h1 {
 }
 
 .back-link:hover {
-    background: #5a6fd8;
+    background: var(--vl-ink, #173e35);
 }
 
 .highlight {
     background: linear-gradient(135deg, #2b7a4520, #1b513020);
     padding: 1.5rem;
-    border-radius: 10px;
+    border-radius: var(--vl-radius-control, 10px);
     margin: 1rem 0;
-    border-left: 4px solid #2b7a45;
+    border-left: 4px solid var(--vl-focus, #2b7a45);
 }
 
 @media (max-width: 768px) {

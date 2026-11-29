@@ -7,8 +7,8 @@
     <title>FAQ - ViewLingo</title>
     <meta name="description" content="ViewLingoについてよくある質問 - macOS用画面翻訳アプリ">
     
-    <link rel="stylesheet" href="../css/faq.css?v=2026102902">
-    <link rel="stylesheet" href="../css/common.css?v=2026102902">
+    <link rel="stylesheet" href="../css/faq.css?v=2026112903">
+    <link rel="stylesheet" href="../css/common.css?v=2026112903">
     <link rel="stylesheet" href="../css/measurement.css?v=2026103002">
 </head>
 <body>
@@ -66,7 +66,7 @@
                 </summary>
                 <div class="faq-answer">
                     ViewLingoは、ビューファインダー内のコンテンツをキャプチャするために<strong>画面録画権限</strong>が必要です。これは、画面コンテンツをキャプチャするすべてのアプリに対するmacOSの要件です。
-                    <div class="highlight"><strong>プライバシーに関する注意：</strong>キャプチャ画像はMac上で処理します。3.0の任意のDeepL比較は、ご自身で選択し同意したテキストのみを送り、スクリーンショットは送信しません。</div>
+                    <div class="highlight"><strong>プライバシーに関する注意：</strong> 連携サービスには送信に同意したテキストだけを送ります。キャプチャ画像はMac上に残ります。</div>
                 </div>
             </details>
         </div>
@@ -91,7 +91,7 @@
                 </summary>
                 <div class="faq-answer">
                     <p>ViewLingoは標準でMac上のApple内蔵翻訳エンジンを使用します。翻訳品質は、元の言語と翻訳先の言語の組み合わせ、場面、文字認識（OCR）の精度、利用できる文脈によって変わります。短いせりふ、名前、専門用語は誤訳されることがあります。</p>
-                    <p>3.0では、ご自身のAPIキーを使う任意のDeepL手動比較を利用できます。明示的に同意し、翻訳をリクエストしたときだけ、ご自身で選んだ原文・文脈・用語を送信します。通常のキャプチャとLiveは引き続きAppleを使用します。結果を比較して判断できますが、どの文章でもDeepLのほうが優れているとは限りません。</p>
+                    <p>画面キャプチャとLiveには、標準でApple翻訳を使用します。ご自身のAPIキーでDeepLと、対応地域ではOpenAIを連携できます。テキストの送信に同意すると、キャプチャ翻訳に連携サービスを選んだり、翻訳結果を個別に比較したりできます。結果は文章によって異なります。</p>
                     より良い結果を得るためのヒント：
                     <ul>
                         <li>くっきり見える文字ほど正確に認識されます</li>
@@ -107,7 +107,7 @@
                     オフラインで翻訳できますか？
                     <span class="expand-icon" aria-hidden="true">▼</span>
                 </summary>
-                <div class="faq-answer"><strong>Apple翻訳なら可能です。</strong> 通常のキャプチャとLiveは言語パックのダウンロード後、オフラインで動作します。3.0で利用できる任意のDeepL比較には、インターネット、ご自身のAPIアカウント、明示的な同意が必要です。</div>
+                <div class="faq-answer"><strong>Apple翻訳なら可能です。</strong> 通常のキャプチャとLiveは言語パックのダウンロード後、オフラインで動作します。 連携サービスを使うには、インターネット接続、ご自身のAPIキー、テキスト送信への同意が必要です。</div>
             </details>
         </div>
         
@@ -186,7 +186,7 @@
                         <li>ViewLingoの定期料金なし</li>
                         <li>標準のApple翻訳はローカル処理</li>
                     </ul>
-                    3.0で利用できる任意のDeepL比較には、ご自身のAPIアカウントが必要です。DeepLの料金と上限はアプリ購入とは別に適用されます。
+                    連携サービスにはご自身のAPIアカウントが必要です。提供元の利用料金と上限はアプリの購入とは別に適用されます。
                 </div>
             </details>
             
@@ -219,7 +219,7 @@
                     ViewLingoで私のデータは安全ですか？
                     <span class="expand-icon" aria-hidden="true">▼</span>
                 </summary>
-                <div class="faq-answer"><p>通常のキャプチャとLiveはMac上のApple翻訳で処理します。3.0で利用できる任意のDeepL比較は初期状態では無効で、ご自身のAPIキー、同意、明示的な翻訳操作が必要です。送信前に原文、同じキャプチャの直前の文章を最大5件、用語を最大5件確認してください。画像、ウインドウ名、履歴全体は送りません。提供元のデータ条件と料金が適用されます。Free / Developerで個人情報や機密情報を送らないでください。</p><p><a href="privacy.html">プライバシーポリシーを読む</a></p></div>
+                <div class="faq-answer"><p>画面キャプチャとLiveには、標準でApple翻訳を使用します。連携サービスで翻訳を比較する場合は、送信内容を確認してから同意してください。 送信前に原文、同じキャプチャの直前の文章を最大5件、用語を最大5件確認してください。画像、ウインドウ名、履歴全体は送りません。提供元のデータ条件と料金が適用されます。Free / Developerで個人情報や機密情報を送らないでください。</p><p><a href="privacy.html">プライバシーポリシーを読む</a></p></div>
             </details>
             
             <details class="faq-item">
@@ -227,7 +227,7 @@
                     画面録画権限についてはどうですか？
                     <span class="expand-icon" aria-hidden="true">▼</span>
                 </summary>
-                <div class="faq-answer"><p>画面収録の権限により、アプリは選択した領域だけをキャプチャします。画像認識はMac上で処理します。キャプチャ画像はローカルに残り、任意のDeepL比較にも選択したテキストのみを送ります。この権限で開発者が画面にリモートアクセスすることはできません。</p></div>
+                <div class="faq-answer"><p>画面収録の権限により、アプリは選択した領域だけをキャプチャします。画像認識はMac上で処理します。キャプチャ画像はMac上に残ります。 連携サービスには送信に同意したテキストだけを送ります。 この権限で開発者が画面にリモートアクセスすることはできません。</p></div>
             </details>
         </div>
         

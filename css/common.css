@@ -1,5 +1,15 @@
-/* ViewLingo shared styles: accessibility and mobile navigation.
-   Brand palette matches the inline page styles (#2b7a45 green). */
+/* Shared ViewLingo brand values, focus and navigation. */
+:root {
+    --vl-font: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    --vl-ink: #173e35;
+    --vl-muted: #53685e;
+    --vl-link: #216033;
+    --vl-surface: #f5f6f2;
+    --vl-line: #c8d4cb;
+    --vl-focus: #2b7a45;
+    --vl-radius-control: 10px;
+    --vl-radius-media: 12px;
+}
 
 /* Skip link: first tab stop, visible only when focused. */
 .skip-link {
@@ -8,7 +18,7 @@
     top: 0;
     z-index: 1100;
     padding: 10px 16px;
-    background: #2b7a45;
+    background: var(--vl-focus);
     color: #ffffff;
     text-decoration: none;
     border-radius: 0 0 6px 0;
@@ -37,7 +47,7 @@ button:focus-visible,
 select:focus-visible,
 summary:focus-visible,
 [tabindex]:focus-visible {
-    outline: 2px solid #2b7a45;
+    outline: 2px solid var(--vl-focus);
     outline-offset: 2px;
 }
 
@@ -86,7 +96,7 @@ summary:focus-visible,
     display: block;
     width: 25px;
     height: 3px;
-    background: #2b7a45;
+    background: var(--vl-focus);
     margin: 3px 0;
     border-radius: 3px;
     transition: transform 0.3s ease, opacity 0.3s ease;
