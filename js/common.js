@@ -77,6 +77,11 @@
         } catch (_) { return true; } // An invalid test context must never enable a collector.
     }
     function internalPage(target, current) {
+        if (target.origin === current.origin && target.hostname === 'viewlingo.foundby.kr') {
+            var page = target.pathname.replace(/\/$/, '').replace(/\.html$/, '');
+            return /^\/(?:index|guide|faq|privacy|featuring|translate-japanese-games-on-mac|feedback)?$/.test(page || '/') ||
+                /^\/(?:ko|ja|zh-hans|zh-hant|en-gb|de-de|fr-fr|es-es|es-mx|pt-br|ru|th|vi)(?:\/(?:index|faq|privacy|feedback))?$/.test(page);
+        }
         return target.origin === current.origin && (
             /^\/ViewLingo\/(?:index\.html|guide\.html|faq\.html|privacy\.html|featuring\.html|translate-japanese-games-on-mac\.html)?$/.test(target.pathname) ||
             /^\/ViewLingo\/(?:ko|ja|zh-hans|zh-hant)\/(?:index\.html|faq\.html|privacy\.html)?$/.test(target.pathname));
@@ -109,9 +114,7 @@
             var storePath = target.pathname.indexOf('/jp/') === 0 ? '/jp/app/id6749508592' : '/app/apple-store/id6749508592';
             return 'https://apps.apple.com' + storePath + '?pt=128040795&ct=' + campaign + '&mt=12';
         }
-        if (target.origin === current.origin && (
-            /^\/ViewLingo\/(?:index\.html|guide\.html|faq\.html|privacy\.html|featuring\.html|translate-japanese-games-on-mac\.html)?$/.test(target.pathname) ||
-            /^\/ViewLingo\/(?:ko|ja|zh-hans|zh-hant)\/(?:index\.html|faq\.html|privacy\.html)?$/.test(target.pathname))) {
+        if (internalPage(target, current)) {
             // New channel routes carry only canonical public campaign metadata internally.
             if (channelRoute(campaign)) target.search = '';
             target.searchParams.set('campaign', campaign);
@@ -160,13 +163,8 @@
         return 'en';
     }
 
-    /* Relative navigation only. The site is served from a project page
-       (puritysb.github.io/ViewLingo/), so a root-absolute '/ko/index.html'
-       would leave the site entirely. */
-    function changeLanguage(lang) {
-        var prefix = currentLocale() === 'en' ? '' : '../';
-        var target = lang === 'en' ? prefix + 'index.html' : prefix + lang + '/index.html';
-        window.location.href = campaignLink(target, window.location.href);
+    function changeLanguage(path) {
+        window.location.href = campaignLink(path, window.location.href);
     }
 
     function setUpLanguageSelector() {
@@ -174,7 +172,8 @@
         if (!selector) {
             return;
         }
-        selector.value = currentLocale();
+        var locale = currentLocale();
+        selector.value = locale === 'en' ? '/' : '/' + locale + '/';
         selector.addEventListener('change', function () {
             changeLanguage(this.value);
         });

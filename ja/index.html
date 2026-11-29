@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+    <script src="../js/legacy-site.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ViewLingo - macOS用リアルタイム画面翻訳</title>
@@ -8,20 +9,29 @@
     <meta name="keywords" content="macOS翻訳, 画面翻訳, ビューファインダー翻訳, オンデバイス翻訳, プライバシー翻訳">
     <meta property="og:title" content="ViewLingo – macOS用画面翻訳アプリ">
     <meta property="og:description" content="ゲーム、画像、文書の文字を選択。その場所で翻訳を読めます。">
-    <meta property="og:image" content="https://puritysb.github.io/ViewLingo/assets/acquisition/20261027/ja/scene-1.jpg">
-    <meta property="og:url" content="https://puritysb.github.io/ViewLingo/ja/">
-    <link rel="canonical" href="https://puritysb.github.io/ViewLingo/ja/">
-    <link rel="alternate" hreflang="en" href="https://puritysb.github.io/ViewLingo/">
-    <link rel="alternate" hreflang="ko" href="https://puritysb.github.io/ViewLingo/ko/">
-    <link rel="alternate" hreflang="ja" href="https://puritysb.github.io/ViewLingo/ja/">
-    <link rel="alternate" hreflang="zh-Hans" href="https://puritysb.github.io/ViewLingo/zh-hans/">
-    <link rel="alternate" hreflang="zh-Hant" href="https://puritysb.github.io/ViewLingo/zh-hant/">
-    <link rel="alternate" hreflang="x-default" href="https://puritysb.github.io/ViewLingo/">
+    <meta property="og:image" content="https://viewlingo.foundby.kr/assets/acquisition/20261027/ja/scene-1.jpg">
+    <meta property="og:url" content="https://viewlingo.foundby.kr/ja/">
+    <link rel="canonical" href="https://viewlingo.foundby.kr/ja/">
+    <link rel="alternate" hreflang="en-US" href="https://viewlingo.foundby.kr/">
+    <link rel="alternate" hreflang="ko" href="https://viewlingo.foundby.kr/ko/">
+    <link rel="alternate" hreflang="ja" href="https://viewlingo.foundby.kr/ja/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://viewlingo.foundby.kr/zh-hans/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://viewlingo.foundby.kr/zh-hant/">
+    <link rel="alternate" hreflang="en-GB" href="https://viewlingo.foundby.kr/en-gb/">
+    <link rel="alternate" hreflang="de-DE" href="https://viewlingo.foundby.kr/de-de/">
+    <link rel="alternate" hreflang="fr-FR" href="https://viewlingo.foundby.kr/fr-fr/">
+    <link rel="alternate" hreflang="es-ES" href="https://viewlingo.foundby.kr/es-es/">
+    <link rel="alternate" hreflang="es-MX" href="https://viewlingo.foundby.kr/es-mx/">
+    <link rel="alternate" hreflang="pt-BR" href="https://viewlingo.foundby.kr/pt-br/">
+    <link rel="alternate" hreflang="ru" href="https://viewlingo.foundby.kr/ru/">
+    <link rel="alternate" hreflang="th" href="https://viewlingo.foundby.kr/th/">
+    <link rel="alternate" hreflang="vi" href="https://viewlingo.foundby.kr/vi/">
+    <link rel="alternate" hreflang="x-default" href="https://viewlingo.foundby.kr/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="ViewLingo – macOS用画面翻訳アプリ">
     <meta name="twitter:description" content="ゲーム、画像、文書の文字を選択。その場所で翻訳を読めます。">
-    <meta name="twitter:image" content="https://puritysb.github.io/ViewLingo/assets/acquisition/20261027/ja/scene-1.jpg">
+    <meta name="twitter:image" content="https://viewlingo.foundby.kr/assets/acquisition/20261027/ja/scene-1.jpg">
 
     <link rel="stylesheet" href="../css/home.css?v=2026102701">
     <link rel="stylesheet" href="../css/common.css?v=2026102902">
@@ -36,7 +46,7 @@
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS 15.0 以降",
       "inLanguage": "ja",
-      "url": "https://puritysb.github.io/ViewLingo/ja/",
+      "url": "https://viewlingo.foundby.kr/ja/",
       "description": "Mac画面上のあらゆるテキストを瞬時に翻訳。買い切り。標準のApple翻訳はローカル処理。Mac App Storeで入手可能。",
       "publisher": {
         "@type": "Organization",
@@ -59,15 +69,9 @@
                 <li><a href="#privacy">プライバシー</a></li>
                 <li><a href="#proof">デモ</a></li>
                 <li><a href="faq.html">FAQ</a></li>
-                <li><a href="https://github.com/puritysb/ViewLingo/issues">サポート</a></li>
+                <li><a href="/ja/feedback/">サポート</a></li>
                 <li>
-                    <select id="languageSelector" aria-label="サイトの言語を選択" class="language-select">
-                        <option value="en">English</option>
-                        <option value="ko">한국어</option>
-                        <option value="ja" selected>日本語</option>
-                        <option value="zh-hans">简体中文</option>
-                        <option value="zh-hant">繁體中文</option>
-                    </select>
+                    <select id="languageSelector" aria-label="サイトの言語を選択" class="language-select"><option value="/">English (US)</option><option value="/ko/">한국어</option><option value="/ja/" selected>日本語</option><option value="/zh-hans/">简体中文</option><option value="/zh-hant/">繁體中文</option><option value="/en-gb/">English (UK)</option><option value="/de-de/">Deutsch</option><option value="/fr-fr/">Français</option><option value="/es-es/">Español (España)</option><option value="/es-mx/">Español (México)</option><option value="/pt-br/">Português (Brasil)</option><option value="/ru/">Русский</option><option value="/th/">ไทย</option><option value="/vi/">Tiếng Việt</option></select>
                 </li>
             </ul>
         </nav>
@@ -89,24 +93,23 @@
       </div>
     </section>
     <section class="acquisition-steps"><div class="container"><h2>気になる言葉を、その場で。</h2><ol><li><span class="step-number">01</span><h3>範囲を選択</h3><p>読みたい画面の文字を囲みます。</p></li><li><span class="step-number">02</span><h3>その場で読む</h3><p>元のウインドウの上で翻訳を読みます。</p></li><li><span class="step-number">03</span><h3>Liveで続ける</h3><p>ゲームや動画を見ながら、変化する画面の文字を翻訳します。</p></li></ol></div></section>
-<section class="acquisition-proof" id="proof"><div class="container"><h2>こんな画面で使えます</h2><div class="proof-grid"><article><img src="../assets/acquisition/20261027/ja/scene-1.jpg" width="1200" height="750" loading="lazy" alt="ゲーム画面に重ねて表示された翻訳を読めます。"><h3>その場で読める</h3><p>ゲーム画面に重ねて表示された翻訳を読めます。</p></article><article><img src="../assets/acquisition/20261027/ja/scene-2.jpg" width="1200" height="750" loading="lazy" alt="会話や画面上の文字を元の位置で読めます。"><h3>別のシーンもその場で</h3><p>会話や画面上の文字を元の位置で読めます。</p></article><article><img src="../assets/acquisition/20261027/ja/scene-3.jpg" width="1200" height="750" loading="lazy" alt="標準のApple翻訳はMac上で処理します。3.0では、自分のAPIキーで選んだテキストだけをDeepLに送って比較することもできます。"><h3>プライバシーを大切に</h3><p>標準のApple翻訳はMac上で処理します。3.0では、自分のAPIキーで選んだテキストだけをDeepLに送って比較することもできます。</p></article></div><div class="purchase-fit"><div><h3>知っておきたいこと</h3><p>ViewLingoは音声ではなく、画面に表示された文字を翻訳します。対応言語の一覧はmacOSから直接取得し、言語パックを一度ダウンロードすればオフラインで翻訳できます。</p></div><a class="cta-button" href="https://apps.apple.com/jp/app/id6749508592?pt=128040795&amp;ct=web&amp;mt=12">Mac App Storeで見る</a></div><aside class="reading-guide"><div><h3>ゲーム画面の翻訳を始める</h3><p>英語ガイドでは日本語ゲームを他言語で読む例を紹介します。範囲指定とLiveの操作は、外国語から日本語への翻訳にも共通です。</p></div><a href="../translate-japanese-games-on-mac.html">ガイドを読む · 英語 <span aria-hidden="true">→</span></a></aside></div></section>
+<section class="acquisition-proof" id="proof"><div class="container"><h2>表、文書、字幕の翻訳を見る</h2><figure class="v3-showreel"><video controls playsinline preload="none" poster="/assets/showcase/ja/screen-translation.jpg" width="1920" height="1080" aria-label="表、文書、字幕の翻訳を見る"><source src="/assets/showcase/ja/screen-translation.mp4" type="video/mp4"></video><figcaption>仕事の表や段組みの文書を読み、Liveで動画の字幕を追う様子をご覧ください。</figcaption></figure><div class="proof-grid"><article><img src="../assets/acquisition/20261027/ja/scene-1.jpg" width="1200" height="750" loading="lazy" alt="ゲーム画面に重ねて表示された翻訳を読めます。"><h3>その場で読める</h3><p>ゲーム画面に重ねて表示された翻訳を読めます。</p></article><article><img src="../assets/acquisition/20261027/ja/scene-2.jpg" width="1200" height="750" loading="lazy" alt="会話や画面上の文字を元の位置で読めます。"><h3>別のシーンもその場で</h3><p>会話や画面上の文字を元の位置で読めます。</p></article><article><img src="../assets/acquisition/20261027/ja/scene-3.jpg" width="1200" height="750" loading="lazy" alt="標準のApple翻訳はMac上で処理します。自分のAPIキーで選んだテキストだけをDeepLに送って比較することもできます。"><h3>プライバシーを大切に</h3><p>標準のApple翻訳はMac上で処理します。自分のAPIキーで選んだテキストだけをDeepLに送って比較することもできます。</p></article></div><div class="purchase-fit"><div><h3>知っておきたいこと</h3><p>ViewLingoは音声ではなく、画面に表示された文字を翻訳します。対応言語の一覧はmacOSから直接取得し、言語パックを一度ダウンロードすればオフラインで翻訳できます。</p></div><a class="cta-button" href="https://apps.apple.com/jp/app/id6749508592?pt=128040795&amp;ct=web&amp;mt=12">Mac App Storeで見る</a></div><aside class="reading-guide"><div><h3>ゲーム画面の翻訳を始める</h3><p>英語ガイドでは日本語ゲームを他言語で読む例を紹介します。範囲指定とLiveの操作は、外国語から日本語への翻訳にも共通です。</p></div><a href="../translate-japanese-games-on-mac.html">ガイドを読む · 英語 <span aria-hidden="true">→</span></a></aside></div></section>
     <section class="v3-preview" id="release-3-3" data-release-version="3.3.0"><div class="container">
-      <p class="eyebrow">ViewLingo 3.3.0</p>
       <h2>画面キャプチャに使う翻訳サービスを選択</h2>
       <p class="v3-intro">テキストの送信に同意すると、接続済みのサービスをキャプチャ翻訳に使えます。サービスを利用できない場合はApple翻訳で処理します。対応するMacではApple Private Cloud Computeによる翻訳比較も利用できます。</p>
-      <p><a href="https://puritysb.github.io/ViewLingo/CHANGELOG.html">バージョン履歴</a></p>
+      <p><a href="https://viewlingo.foundby.kr/CHANGELOG.html">バージョン履歴</a></p>
     </div></section>
     <section class="v3-preview" id="release-3-1"><div class="container">
-      <p class="eyebrow">ViewLingo 3.1 が登場</p><h2>字幕の変化に追いつくLive、より安定した画面キャプチャ。</h2>
+      <h2>字幕の変化に追いつくLive、より安定した画面キャプチャ。</h2>
       <ul>
         <li><strong>翻訳中も次の字幕を読み取ります</strong> — Liveは字幕の翻訳中も画面を読み取り続けます。最初の翻訳中にビューファインダーを移動・サイズ変更するとキャプチャが止まる問題も修正しました。</li>
         <li><strong>短い単語やアラビア語を読みやすく</strong> — macOS 27で短い単語の認識を改善し、別ウインドウではアラビア語を右揃えで表示します。</li>
-        <li><strong>送る内容を選んで問題を報告</strong> — 内容を確認し、不要な項目を外したり画像の一部を隠したりしてから、メールの下書きを開くかファイルに保存できます。</li>
+        <li><strong>送る内容を選んで問題を報告</strong> — 内容を確認し、不要な項目を外したり画像の一部を隠したりしてから、メールの下書きを開くかファイルに保存できます。対応地域では、翻訳品質の報告をアプリから直接送信することもできます。</li>
         <li><strong>ショートカットで画像を翻訳</strong> — Mac上で画像を翻訳し、原文と訳文を次のアクションに渡せます。この操作には画面収録の許可は不要です。</li>
       </ul>
     </div></section>
     <section class="v3-preview" id="v3-preview"><div class="container">
-      <p class="eyebrow">ViewLingo 3.0 · 公開中</p><h2>選べる翻訳、わかりやすい設定。</h2><p class="v3-intro">Appleの翻訳は引き続きMac上で処理します。別の訳が必要なときだけ、ご自身のDeepL接続で選んだ文章を比較できます。</p>
+      <h2>翻訳設定</h2><p class="v3-intro">Appleの翻訳は引き続きMac上で処理します。別の訳が必要なときだけ、ご自身のDeepL接続で選んだ文章を比較できます。</p>
       <ul class="v3-benefits"><li>ビューファインダーや履歴から比較を開く。</li><li>送信する文脈と用語集の表記を自分で選ぶ。</li><li>言語をドラッグで並べ、訳文の表示位置を選ぶ。</li><li>初期設定でガラス操作・原文切替・Liveの例を体験。</li></ul>
       <figure class="v3-showreel" id="v3-showreel"><h3>27秒で見るViewLingo 3.0</h3>
         <video controls playsinline preload="none" poster="../assets/acquisition/20261029-localized/ja/poster.jpg" width="1920" height="1080" aria-label="27秒で見るViewLingo 3.0"><source src="../assets/acquisition/20261029-localized/ja/showreel.mp4?v=2026102903" type="video/mp4"></video>
@@ -115,12 +118,12 @@
       <div class="v3-media"><figure><figcaption>Apple翻訳のさまざまな使い方 · 文書、ゲーム、動画字幕を日本語で読む実際の録画です。一部以前のUIを含みます。 一部では原文も残って見えます。</figcaption><video controls playsinline preload="none" poster="../assets/acquisition/20261029-localized/ja/use-cases-poster.jpg" width="1920" height="1080" aria-label="文書、ゲーム、変わる動画字幕"><source src="../assets/acquisition/20261029-localized/ja/use-cases.mp4" type="video/mp4"></video></figure>
       <figure><a href="../assets/acquisition/20261029-localized/ja/settings.jpg?v=2026102903"><img src="../assets/acquisition/20261029-localized/ja/settings.jpg?v=2026102903" width="1920" height="1200" loading="lazy" alt="言語と翻訳の設定 · 実際の日本語UI"></a><figcaption>言語と翻訳の設定 · 実際の日本語UI</figcaption></figure></div>
       <div class="v3-onboarding">
-        <div class="v3-onboarding-copy"><img class="v3-app-icon" src="../assets/acquisition/20261029-onboarding/icon.png" width="100" height="100" loading="lazy" alt="ViewLingo 3.0">
+        <div class="v3-onboarding-copy"><img class="v3-app-icon" src="../assets/acquisition/20261029-onboarding/icon.png" width="100" height="100" loading="lazy" alt="ViewLingo">
           <h3>薄い翻訳ガラスで、最初の一歩をわかりやすく。</h3><p>新しいアイコンは、原文に薄い翻訳のガラスを重ねて読む体験を表しています。新しい初期設定では、例文の上でガラスをドラッグし、原文と訳文を切り替え、Liveのデモも試せます。</p><p class="v3-onboarding-note">内蔵の例文を使うため、画面をキャプチャしたり外部サービスにテキストを送信したりせずに操作を学べます。</p>
         </div>
         <figure><a href="../assets/acquisition/20261029-localized/ja/onboarding.png"><img src="../assets/acquisition/20261029-localized/ja/onboarding.png" width="1800" height="1400" loading="lazy" alt="初期設定の使い方ガイド · 実際の日本語UI"></a><figcaption>初期設定の使い方ガイド · 実際の日本語UI</figcaption></figure>
       </div>
-      <p class="v3-note">DeepLは任意機能です。ご自身のAPIアカウントとインターネット接続が必要で、別途利用料金が発生する場合があります。LiveはMac上で処理します。ネイティブLiquid GlassはmacOS 26以降に対応。ViewLingo 3.0はApp Storeで公開中です。</p>
+      <p class="v3-note">DeepLは任意機能です。ご自身のAPIアカウントとインターネット接続が必要で、別途利用料金が発生する場合があります。LiveではMac上のApple翻訳を使えます。ネイティブLiquid GlassはmacOS 26以降に対応。</p>
     </div></section>
     <section class="try-demo" id="try">
         <div class="container">
@@ -188,7 +191,7 @@
                 <div class="feature-card">
                     <div class="feature-icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="#2b7a45" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="2"/><path d="M8 10h10M8 14h8"/><circle cx="26" cy="9" r="2.4"/><circle cx="26" cy="16" r="2.4"/><circle cx="26" cy="23" r="2.4"/></svg></div>
                     <h3>コンパクトなツールバー</h3>
-                    <p>コンパクトなツールバーからLive・再試行・閉じるを操作できます。3.0では画面いっぱいの選択でも、端のサイズ変更領域を空けて内側に配置します。</p>
+                    <p>コンパクトなツールバーからLive・再試行・閉じるを操作できます。画面いっぱいの選択でも、端のサイズ変更領域を空けて内側に配置します。</p>
                 </div>
             </div>
         </div>
@@ -197,7 +200,7 @@
 <section class="privacy-section" id="privacy">
         <div class="container">
             <h2>プライバシーを大切にする翻訳</h2>
-            <p class="section-intro">標準のApple翻訳はローカルで処理します。3.0では、ご自身のAPIアカウントを設定して同意したうえで、別画面でのDeepL比較を選べます。</p>
+            <p class="section-intro">標準のApple翻訳はローカルで処理します。ご自身のAPIアカウントを設定して同意したうえで、別画面でのDeepL比較を選べます。</p>
             <div class="privacy-features">
                 <div class="privacy-item">
                     <h3>Mac上のApple翻訳</h3>
@@ -208,7 +211,7 @@
                     <p>標準のApple翻訳はMac上で処理します。任意のDeepL比較では、選んだテキストと認証・通信情報をDeepLへ送信します。詳しい送信範囲はプライバシーポリシーで確認できます。</p>
                 </div>
                 <div class="privacy-item">
-                    <h3>3.0の任意のDeepL</h3>
+                    <h3>オプションのDeepL</h3>
                     <p>明示的に翻訳を依頼した際に、選択した原文、最大5件の直前の文章、最大5件の用語のみを送ります。DeepLの条件と料金が適用されます。</p>
                 </div>
                 <div class="privacy-item">
@@ -276,7 +279,7 @@
             <div class="footer-links">
             <a href="faq.html">FAQ</a>
             <a href="privacy.html">プライバシーポリシー</a>
-            <a href="https://github.com/puritysb/ViewLingo/issues">サポート</a>
+            <a href="/ja/feedback/">サポート</a>
             <a href="https://github.com/puritysb/ViewLingo">GitHub</a>
             <a href="mailto:admin@foundby.kr">お問い合わせ</a>
         </div>

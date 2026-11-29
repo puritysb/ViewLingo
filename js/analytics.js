@@ -80,7 +80,8 @@
             started = true;
             if (!qa) window.ViewLingoGoogle.analytics(ID, {
                 send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
-                cookie_domain: 'puritysb.github.io', cookie_path: '/ViewLingo/', cookie_prefix: 'vl',
+                cookie_domain: window.location.hostname === 'viewlingo.foundby.kr' ? 'none' : 'puritysb.github.io',
+                    cookie_path: window.location.hostname === 'viewlingo.foundby.kr' ? '/' : '/ViewLingo/', cookie_prefix: 'vl',
                 cookie_expires: TTL / 1000, cookie_update: false,
                 page_location: page.origin + pagePath, page_referrer: '', page_title: 'ViewLingo',
                 campaign_source: meta.source, campaign_medium: meta.medium,
