@@ -19,6 +19,7 @@ test('all homepage locales lead with the evergreen work and subtitle demo', () =
         assert(html.includes('id="real-demo"'), file);
         assert(!sources.some(src => src.includes('/showreel.mp4')), file);
         if (locales[locale]) {
+            assert(html.indexOf('id="real-demo"') < html.indexOf('class="acquisition-details"'), file);
             assert.equal(sources[1], `/assets/acquisition/20261027/${locale}/gameplay.mp4`, file);
             assert(html.includes(`href="/releases/viewlingo-3-0#${locale}"`), file);
         }
@@ -66,7 +67,7 @@ test('all localized homepages load the shared media viewer and updated interacti
     for (const file of Object.values(locales)) {
         const html = fs.readFileSync(file, 'utf8');
         for (const asset of ['js/media.js', 'js/common.js', 'css/common.css', 'css/acquisition.css', 'assets/demo-interactive.js', 'assets/demo-interactive.css']) {
-            const revision = asset === 'css/acquisition.css' ? '2026112901' : asset === 'js/common.js' ? '2026110802' : '2026102902';
+            const revision = asset === 'css/acquisition.css' ? '2026112902' : asset === 'js/common.js' ? '2026110802' : '2026102902';
             assert(html.includes(`${asset}?v=${revision}`), `${file}: ${asset}`);
         }
     }

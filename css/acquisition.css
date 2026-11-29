@@ -1,18 +1,19 @@
 /* Acquisition presentation: actual product evidence and a clear purchase path. */
 .acquisition-hero { background: #f5f4ec; padding: 76px 0 68px; }
-.acquisition-layout { display: grid; grid-template-columns: .88fr 1.12fr; gap: 48px; align-items: center; max-width: 1248px; }
-.acquisition-copy { min-width: 0; }
+.acquisition-layout { display: grid; grid-template-columns: .88fr 1.12fr; grid-template-areas: "copy demo" "details demo"; column-gap: 48px; row-gap: 20px; align-items: center; max-width: 1248px; }
+.acquisition-copy { grid-area: copy; align-self: end; min-width: 0; }
+.acquisition-details { grid-area: details; align-self: start; }
 .eyebrow { font-size: .75rem; letter-spacing: .12em; text-transform: none; font-weight: 700; color: #53685e; margin-bottom: 22px; }
 .acquisition-hero h1 { font-size: clamp(2.5rem, 4.2vw, 4.1rem); line-height: 1.1; letter-spacing: -.045em; margin-bottom: 24px; }
 .acquisition-hero h1 > span { display: block; }
-.acquisition-intro { font-size: 1.1rem; color: #40594f; margin-bottom: 28px; max-width: 540px; }
+.acquisition-intro { font-size: 1.1rem; color: #40594f; max-width: 540px; }
 .acquisition-actions { display: flex; align-items: center; gap: 16px 22px; flex-wrap: wrap; }
 .demo-link { font-size: .9rem; font-weight: 600; color: #173e35; padding-block: 10px; }
 .purchase-note { font-size: .88rem; font-weight: 650; margin: 22px 0 6px; }
 .compatibility { font-size: .8rem; color: #53685e; max-width: 460px; }
 .compatibility + .compatibility { margin-top: 8px; }
 .compatibility a { color: inherit; }
-.acquisition-hero .hero-media { margin: 0; min-width: 0; }
+.acquisition-hero .hero-media { grid-area: demo; margin: 0; min-width: 0; }
 .acquisition-hero .hero-media__frame { border-radius: 16px; border: 1px solid #173e351c; box-shadow: 0 16px 36px #173e351a; background: #173e35; }
 .hero-media__frame:focus-visible { outline: 3px solid #216033; outline-offset: 5px; }
 .hero-media figcaption { font-size: .76rem; line-height: 1.6; color: #53685e; margin: 16px 6px 0; text-align: center; }
@@ -39,17 +40,18 @@
 .reading-guide a { flex-shrink: 0; font-weight: 600; font-size: .9rem; }
 .illustration-note { font-size: .85rem; color: #53685e; margin-top: 16px; }
 #real-demo, #proof { scroll-margin-top: 0; }
-@media (max-width: 1080px) { .acquisition-layout { gap: 32px; } .acquisition-hero h1 { font-size: 3rem; } }
+@media (max-width: 1080px) { .acquisition-layout { column-gap: 32px; } .acquisition-hero h1 { font-size: 3rem; } }
 @media (max-width: 900px) {
-    .acquisition-layout { grid-template-columns: 1fr; gap: 36px; }
+    .acquisition-layout { grid-template-columns: 1fr; grid-template-areas: "copy" "demo" "details"; gap: 24px; }
     .acquisition-copy { max-width: 680px; }
     .acquisition-hero h1 { max-width: 650px; }
     .acquisition-hero .hero-media { max-width: 760px; }
     .purchase-fit { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 640px) {
-    .acquisition-hero { padding: 44px 0; }
-    .acquisition-hero h1 { font-size: clamp(2.25rem, 9vw, 3rem); }
+    .acquisition-hero { padding: 28px 0 40px; }
+    .acquisition-hero .eyebrow { margin-bottom: 12px; }
+    .acquisition-hero h1 { font-size: clamp(2.25rem, 9vw, 3rem); margin-bottom: 16px; }
     .acquisition-intro { font-size: 1.03rem; }
     .acquisition-steps, .acquisition-proof { padding-block: 52px; }
     .acquisition-steps ol, .proof-grid { grid-template-columns: 1fr; gap: 28px; }
@@ -57,7 +59,7 @@
     .reading-guide { align-items: flex-start; flex-direction: column; gap: 16px; }
 }
 
-/* Supplemental 3.0 evidence; preserve the existing capture/Live hero video. */
+/* Translation settings and secondary product examples. */
 .v3-preview { padding-block: 72px; background: #102c2a; color: #f4fbf7; }
 .v3-preview .eyebrow { color: #81e8bd; margin-bottom: 16px; }
 .v3-preview h2 { color: inherit; font-size: clamp(1.9rem, 3.2vw, 2.7rem); letter-spacing: -.03em; margin-bottom: 20px; }
