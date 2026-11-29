@@ -4,9 +4,9 @@
 
 Before reporting issues, please check our documentation:
 
-- **[User Guide](https://puritysb.github.io/ViewLingo/guide)** - Complete usage instructions
-- **[FAQ](https://puritysb.github.io/ViewLingo/faq)** - Frequently asked questions
-- **[Privacy Policy](https://puritysb.github.io/ViewLingo/privacy)** - How we protect your data
+- **[User Guide](https://viewlingo.foundby.kr/guide)** - Complete usage instructions
+- **[FAQ](https://viewlingo.foundby.kr/faq)** - Frequently asked questions
+- **[Privacy Policy](https://viewlingo.foundby.kr/privacy)** - How we protect your data
 
 ## 🐛 Reporting Bugs
 
@@ -39,7 +39,7 @@ Have an idea for ViewLingo? We'd love to hear it:
 For general questions, usage tips, or community discussion:
 
 - **[GitHub Discussions](https://github.com/puritysb/ViewLingo/discussions)** - Community Q&A
-- **[FAQ Page](https://puritysb.github.io/ViewLingo/faq)** - Common questions answered
+- **[FAQ Page](https://viewlingo.foundby.kr/faq)** - Common questions answered
 
 ## 🏷️ Issue Labels
 

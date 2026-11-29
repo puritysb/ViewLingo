@@ -6,4 +6,4 @@
 - 수동 비교는 직접 선택한 텍스트와 옵션만 전송합니다. 지원 환경에서 Apple Private Cloud Compute를 별도로 동의해 이용할 수 있으며, Apple이 서비스 한도를 적용합니다.
 - 앱에서 동의를 철회할 수 있습니다. 서비스별 전송 정보, 제공업체 방침, 웹사이트의 별도 측정 설정은 전문에서 확인할 수 있습니다.
 
-[ViewLingo 개인정보처리방침](https://puritysb.github.io/ViewLingo/ko/privacy.html)
+[ViewLingo 개인정보처리방침](https://viewlingo.foundby.kr/ko/privacy.html)

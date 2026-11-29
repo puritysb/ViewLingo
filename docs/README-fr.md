@@ -2,7 +2,7 @@
 
 🌍 Language: [English](../README.md) | [한국어](README-ko.md) | [日本語](README-ja.md) | [简体中文](README-zh-Hans.md) | [繁體中文](README-zh-Hant.md) | [ไทย](README-th.md) | [Español](README-es.md) | **Français** | [Deutsch](README-de.md) | [Tiếng Việt](README-vi.md)
 
-[Historique des versions](https://puritysb.github.io/ViewLingo/CHANGELOG.html)
+[Historique des versions](https://viewlingo.foundby.kr/CHANGELOG)
 
 [![Télécharger sur Mac App Store](https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg)](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12)
 
@@ -48,7 +48,7 @@ Faites glisser un viseur sur un jeu, une vidéo, une photo, un PDF ou n'importe 
 - 📧 Email : admin@foundby.kr
 
 ### 🔐 Confidentialité
-Les captures habituelles et Live utilisent Apple sur votre Mac ; la version 2.x reste locale. Dans la version 3.0, vous pouvez enregistrer votre propre clé API DeepL dans le Trousseau et demander une comparaison séparée après consentement. Seuls le texte original choisi, au plus cinq passages précédents de la même capture et cinq termes sélectionnés sont envoyés. Les images, titres de fenêtres et l’historique complet ne sont pas envoyés. L’historique et les projets restent locaux ; l’app ne collecte aucune télémétrie. Vérifiez les conditions de données du fournisseur et n’envoyez pas de textes personnels ou confidentiels avec Free / Developer. Consultez la [Politique de Confidentialité](https://puritysb.github.io/ViewLingo/privacy.html).
+Les captures habituelles et Live utilisent Apple sur votre Mac ; la version 2.x reste locale. Dans la version 3.0, vous pouvez enregistrer votre propre clé API DeepL dans le Trousseau et demander une comparaison séparée après consentement. Seuls le texte original choisi, au plus cinq passages précédents de la même capture et cinq termes sélectionnés sont envoyés. Les images, titres de fenêtres et l’historique complet ne sont pas envoyés. L’historique et les projets restent locaux ; l’app ne collecte aucune télémétrie. Vérifiez les conditions de données du fournisseur et n’envoyez pas de textes personnels ou confidentiels avec Free / Developer. Consultez la [Politique de Confidentialité](https://viewlingo.foundby.kr/privacy.html).
 
 ### 🌟 Pourquoi ViewLingo ?
 - **Instantané** : Pas de copier-coller, pas de changement d'app
@@ -64,7 +64,7 @@ Fait avec ❤️ pour les apprenants de langues et les citoyens du monde
 </p>
 
 <p align="center">
-  <a href="https://puritysb.github.io/ViewLingo/privacy">Politique de Confidentialité</a> •
+  <a href="https://viewlingo.foundby.kr/privacy">Politique de Confidentialité</a> •
   <a href="../SUPPORT.md">Support</a> •
-  <a href="https://puritysb.github.io/ViewLingo/CHANGELOG.html">Notes de Version</a>
+  <a href="https://viewlingo.foundby.kr/CHANGELOG">Notes de Version</a>
 </p>

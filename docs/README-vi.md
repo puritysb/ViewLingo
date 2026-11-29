@@ -2,7 +2,7 @@
 
 🌍 Language: [English](../README.md) | [한국어](README-ko.md) | [日本語](README-ja.md) | [简体中文](README-zh-Hans.md) | [繁體中文](README-zh-Hant.md) | [ไทย](README-th.md) | [Español](README-es.md) | [Français](README-fr.md) | [Deutsch](README-de.md) | **Tiếng Việt**
 
-[Lịch sử phiên bản](https://puritysb.github.io/ViewLingo/CHANGELOG.html)
+[Lịch sử phiên bản](https://viewlingo.foundby.kr/CHANGELOG)
 
 [![Tải về trên Mac App Store](https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg)](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12)
 
@@ -48,7 +48,7 @@ Kéo khung ngắm lên game, video, ảnh, PDF hay bất kỳ cửa sổ ứng d
 - 📧 Email: admin@foundby.kr
 
 ### 🔐 Quyền Riêng Tư
-Chụp thông thường và Live dùng Apple trên Mac; phiên bản 2.x tiếp tục xử lý cục bộ. Trong 3.0, bạn có thể lưu khóa API DeepL riêng vào Chuỗi khóa, đồng ý rồi chủ động yêu cầu so sánh riêng. Chỉ gửi nguyên văn đã chọn, tối đa năm đoạn trước đó trong cùng ảnh chụp và năm thuật ngữ đã chọn. Không gửi hình ảnh, tiêu đề cửa sổ hay toàn bộ lịch sử. Lịch sử và dự án được lưu cục bộ; ứng dụng không thu thập dữ liệu đo từ xa. Hãy xem điều khoản dữ liệu của nhà cung cấp và không gửi nội dung cá nhân hoặc bí mật bằng Free / Developer. Xem [Chính sách quyền riêng tư](https://puritysb.github.io/ViewLingo/privacy.html).
+Chụp thông thường và Live dùng Apple trên Mac; phiên bản 2.x tiếp tục xử lý cục bộ. Trong 3.0, bạn có thể lưu khóa API DeepL riêng vào Chuỗi khóa, đồng ý rồi chủ động yêu cầu so sánh riêng. Chỉ gửi nguyên văn đã chọn, tối đa năm đoạn trước đó trong cùng ảnh chụp và năm thuật ngữ đã chọn. Không gửi hình ảnh, tiêu đề cửa sổ hay toàn bộ lịch sử. Lịch sử và dự án được lưu cục bộ; ứng dụng không thu thập dữ liệu đo từ xa. Hãy xem điều khoản dữ liệu của nhà cung cấp và không gửi nội dung cá nhân hoặc bí mật bằng Free / Developer. Xem [Chính sách quyền riêng tư](https://viewlingo.foundby.kr/privacy.html).
 
 ### 🌟 Tại Sao Chọn ViewLingo?
 - **Tức thì**: Không cần sao chép-dán, không cần chuyển ứng dụng
@@ -64,7 +64,7 @@ Chụp thông thường và Live dùng Apple trên Mac; phiên bản 2.x tiếp 
 </p>
 
 <p align="center">
-  <a href="https://puritysb.github.io/ViewLingo/privacy">Chính Sách Quyền Riêng Tư</a> •
+  <a href="https://viewlingo.foundby.kr/privacy">Chính Sách Quyền Riêng Tư</a> •
   <a href="../SUPPORT.md">Hỗ Trợ</a> •
-  <a href="https://puritysb.github.io/ViewLingo/CHANGELOG.html">Ghi Chú Phát Hành</a>
+  <a href="https://viewlingo.foundby.kr/CHANGELOG">Ghi Chú Phát Hành</a>
 </p>

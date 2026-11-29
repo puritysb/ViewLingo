@@ -2,7 +2,7 @@
 
 🌍 Language: [English](../README.md) | [한국어](README-ko.md) | [日本語](README-ja.md) | [简体中文](README-zh-Hans.md) | [繁體中文](README-zh-Hant.md) | **ไทย** | [Español](README-es.md) | [Français](README-fr.md) | [Deutsch](README-de.md) | [Tiếng Việt](README-vi.md)
 
-[ประวัติเวอร์ชัน](https://puritysb.github.io/ViewLingo/CHANGELOG.html)
+[ประวัติเวอร์ชัน](https://viewlingo.foundby.kr/CHANGELOG)
 
 [![ดาวน์โหลดบน Mac App Store](https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg)](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12)
 
@@ -48,7 +48,7 @@
 - 📧 อีเมล: admin@foundby.kr
 
 ### 🔐 ความเป็นส่วนตัว
-การจับภาพปกติและ Live ใช้ Apple บน Mac ส่วนเวอร์ชัน 2.x ยังคงทำงานในเครื่อง ใน 3.0 คุณสามารถบันทึกคีย์ API DeepL ของตนเองในพวงกุญแจ ให้ความยินยอม แล้วสั่งเปรียบเทียบแยกต่างหากได้ ระบบส่งเฉพาะต้นฉบับที่เลือก ข้อความก่อนหน้าในภาพเดียวกันไม่เกินห้ารายการ และคำศัพท์ที่เลือกไม่เกินห้าคำ ไม่ส่งรูปภาพ ชื่อหน้าต่าง หรือประวัติทั้งหมด ประวัติและโปรเจ็กต์เก็บไว้ในเครื่อง และแอปไม่เก็บสถิติการใช้งาน โปรดอ่านเงื่อนไขข้อมูลของผู้ให้บริการ และอย่าส่งข้อมูลส่วนบุคคลหรือข้อความลับผ่าน Free / Developer ดู[นโยบายความเป็นส่วนตัว](https://puritysb.github.io/ViewLingo/privacy.html)
+การจับภาพปกติและ Live ใช้ Apple บน Mac ส่วนเวอร์ชัน 2.x ยังคงทำงานในเครื่อง ใน 3.0 คุณสามารถบันทึกคีย์ API DeepL ของตนเองในพวงกุญแจ ให้ความยินยอม แล้วสั่งเปรียบเทียบแยกต่างหากได้ ระบบส่งเฉพาะต้นฉบับที่เลือก ข้อความก่อนหน้าในภาพเดียวกันไม่เกินห้ารายการ และคำศัพท์ที่เลือกไม่เกินห้าคำ ไม่ส่งรูปภาพ ชื่อหน้าต่าง หรือประวัติทั้งหมด ประวัติและโปรเจ็กต์เก็บไว้ในเครื่อง และแอปไม่เก็บสถิติการใช้งาน โปรดอ่านเงื่อนไขข้อมูลของผู้ให้บริการ และอย่าส่งข้อมูลส่วนบุคคลหรือข้อความลับผ่าน Free / Developer ดู[นโยบายความเป็นส่วนตัว](https://viewlingo.foundby.kr/privacy.html)
 
 ### 🌟 ทำไมต้อง ViewLingo?
 - **ทันที**: ไม่ต้องคัดลอก-วาง ไม่ต้องสลับแอป
@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
-  <a href="https://puritysb.github.io/ViewLingo/privacy">นโยบายความเป็นส่วนตัว</a> •
+  <a href="https://viewlingo.foundby.kr/privacy">นโยบายความเป็นส่วนตัว</a> •
   <a href="../SUPPORT.md">การสนับสนุน</a> •
-  <a href="https://puritysb.github.io/ViewLingo/CHANGELOG.html">บันทึกการเผยแพร่</a>
+  <a href="https://viewlingo.foundby.kr/CHANGELOG">บันทึกการเผยแพร่</a>
 </p>

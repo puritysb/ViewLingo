@@ -2,7 +2,7 @@
 
 🌍 Language: [English](../README.md) | [한국어](README-ko.md) | [日本語](README-ja.md) | [简体中文](README-zh-Hans.md) | [繁體中文](README-zh-Hant.md) | [ไทย](README-th.md) | [Español](README-es.md) | [Français](README-fr.md) | **Deutsch** | [Tiếng Việt](README-vi.md)
 
-[Versionsverlauf](https://puritysb.github.io/ViewLingo/CHANGELOG.html)
+[Versionsverlauf](https://viewlingo.foundby.kr/CHANGELOG)
 
 [![Im Mac App Store herunterladen](https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg)](https://apps.apple.com/app/apple-store/id6749508592?pt=128040795&ct=github&mt=12)
 
@@ -48,7 +48,7 @@ Ziehen Sie einen Sucher über ein Spiel, ein Video, ein Foto, ein PDF oder ein b
 - 📧 E-Mail: admin@foundby.kr
 
 ### 🔐 Datenschutz
-Normale Aufnahmen und Live verwenden Apple auf Ihrem Mac; 2.x bleibt lokal. In 3.0 können Sie Ihren eigenen DeepL-API-Schlüssel im Schlüsselbund speichern und nach Ihrer Zustimmung einen separaten Vergleich anfordern. Gesendet werden nur der ausgewählte Originaltext, höchstens fünf vorherige Passagen derselben Aufnahme und fünf ausgewählte Begriffe. Bilder, Fenstertitel und der gesamte Verlauf werden nicht gesendet. Verlauf und Projekte bleiben lokal; die App sammelt keine Telemetrie. Prüfen Sie die Datenbedingungen des Anbieters und senden Sie mit Free / Developer keine personenbezogenen oder vertraulichen Texte. Einzelheiten enthält die [Datenschutzerklärung](https://puritysb.github.io/ViewLingo/privacy.html).
+Normale Aufnahmen und Live verwenden Apple auf Ihrem Mac; 2.x bleibt lokal. In 3.0 können Sie Ihren eigenen DeepL-API-Schlüssel im Schlüsselbund speichern und nach Ihrer Zustimmung einen separaten Vergleich anfordern. Gesendet werden nur der ausgewählte Originaltext, höchstens fünf vorherige Passagen derselben Aufnahme und fünf ausgewählte Begriffe. Bilder, Fenstertitel und der gesamte Verlauf werden nicht gesendet. Verlauf und Projekte bleiben lokal; die App sammelt keine Telemetrie. Prüfen Sie die Datenbedingungen des Anbieters und senden Sie mit Free / Developer keine personenbezogenen oder vertraulichen Texte. Einzelheiten enthält die [Datenschutzerklärung](https://viewlingo.foundby.kr/privacy.html).
 
 ### 🌟 Warum ViewLingo?
 - **Sofort**: Kein Kopieren und Einfügen, kein App-Wechsel
@@ -64,7 +64,7 @@ Mit ❤️ für Sprachlernende und Weltbürger gemacht
 </p>
 
 <p align="center">
-  <a href="https://puritysb.github.io/ViewLingo/privacy">Datenschutzerklärung</a> •
+  <a href="https://viewlingo.foundby.kr/privacy">Datenschutzerklärung</a> •
   <a href="../SUPPORT.md">Support</a> •
-  <a href="https://puritysb.github.io/ViewLingo/CHANGELOG.html">Versionshinweise</a>
+  <a href="https://viewlingo.foundby.kr/CHANGELOG">Versionshinweise</a>
 </p>

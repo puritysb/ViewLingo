@@ -26,7 +26,7 @@ for (const name of ['README.md', ...docs]) {
     const text = fs.readFileSync(path.join(root, name), 'utf8');
     const urls = Array.from(text.matchAll(/(?:\]\(|href=")([^)"\s]+)/g), match => match[1]);
     assert.ok(urls.some(url => /^https:\/\/apps\.apple\.com\/[^?#]*\/id6749508592(?:[?#]|$)/.test(url)), 'Mac App Store');
-    assert.ok(urls.includes('https://puritysb.github.io/ViewLingo/CHANGELOG.html'), 'version history');
+    assert.ok(urls.includes('https://viewlingo.foundby.kr/CHANGELOG'), 'version history');
     assert.ok(urls.some(url => /^(?:.*\/)?SUPPORT(?:-ko)?\.md$/.test(url) ||
       /^https:\/\/github\.com\/puritysb\/ViewLingo\/(?:issues|discussions)(?:[/?#]|$)/.test(url)), 'support');
     assert.ok(!urls.some(url => /^https:\/\/github\.com\/puritysb\/ViewLingo\/(?:releases|tags)(?:[/?#]|$)/i.test(url)), 'retired release links');
