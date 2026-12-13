@@ -1,5 +1,17 @@
 # ViewLingo Changelog
 
+## Version 3.5.0 (December 13, 2026 KST)
+
+- Save phrases from Translation History and find them again by original text or translation.
+- Choose a practice language in Daily Mission. Saved phrases and review dates stay on this Mac after the capture expires.
+- Improved first-time setup and restarting translation after language-pack installation.
+
+## Version 3.4.0 (December 3, 2026 KST)
+
+- Live clears the previous translation sooner when game dialogue changes and fits longer translations within tables more reliably.
+- Connect to LM Studio or Ollama on the same Mac and choose an engine for Live.
+- Preview the original capture and translated overlay side by side before choosing and redacting images for a quality report.
+
 ## Version 3.3.0 (November 20, 2026 KST)
 
 Choose a connected service for screen captures after you approve text sharing. If it’s unavailable, ViewLingo uses Apple Translation. On supported Macs, you can also compare translations with Apple Private Cloud Compute.
