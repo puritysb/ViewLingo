@@ -99,3 +99,13 @@
 
 .v3-preview a { color: #a8e9c9; }
 .v3-preview a:focus-visible { outline-color: #81e8bd; }
+
+/* Phrase learning sits beside the screen-translation workflow, not in a release banner. */
+.acquisition-learning-link { margin-top: 14px; font-weight: 650; }
+.acquisition-learning-link a, .phrase-learning-history a { color: var(--vl-link, #216033); text-underline-offset: .16em; }
+.acquisition-learning-link a:focus-visible, .phrase-learning-history a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.phrase-learning { background: #edf2eb; scroll-margin-top: 6rem; }
+.phrase-learning ol { padding-inline-start: 0; gap: 18px; }
+.phrase-learning li { min-width: 0; padding: 22px; background: #fff; border: 1px solid #dce5dc; border-radius: 16px; }
+.phrase-learning-note { margin-top: 22px; }
+.phrase-learning-history { margin-top: 8px; font-size: .9rem; }

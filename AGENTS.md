@@ -21,3 +21,11 @@ across versions without copying the latest release announcement into it.
 Run `node --test tests/readme-links.test.cjs` after editing a README. The test
 checks navigation. Review the changed product claims in each affected language
 against the release and policy, and report any translation still pending.
+
+## Product homepage
+
+Describe current capabilities without pinning version numbers on any localized
+homepage. Keep release numbers and dated announcements in the version history.
+Preserve the homepage’s language-learning path: save from Translation History,
+find by original or translated text, then review in Daily Mission. Explain that
+saved phrases and review dates can outlast the capture on the same Mac.
