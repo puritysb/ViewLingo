@@ -1,5 +1,11 @@
 # ViewLingo Changelog
 
+## Version 3.5.1 (December 22, 2026 KST)
+
+- Turn on Click Through in the toolbar to select a dialogue option or use the app beneath a translation. Press Esc once to bring the controls back.
+- Large translation areas now resize smoothly.
+- Retry a capture after a temporary error.
+
 ## Version 3.5.0 (December 13, 2026 KST)
 
 - Save phrases from Translation History and find them again by original text or translation.
